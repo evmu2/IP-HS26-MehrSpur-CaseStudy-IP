@@ -1,0 +1,7 @@
+﻿plan,requirement,scenarios_meeting_requirement_percent,mean_failure_years
+baseline,"pt_share > 0.175, Years 20–40",23.5,10.5
+static1,"pt_share > 0.175, Years 20–40",88.0,1.785
+static2,"pt_share > 0.175, Years 20–40",95.5,0.74
+staged1,"pt_share > 0.175, Years 20–40",95.5,0.74
+staged2,"pt_share > 0.175, Years 20–40",95.5,0.74
+flexible,"pt_share > 0.175, Years 20–40",23.5,5.395

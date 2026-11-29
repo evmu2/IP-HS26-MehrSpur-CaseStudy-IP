@@ -78,7 +78,7 @@ NOMINAL_PARAMS = {
     # -------------------------------------------------------------------------
     # PT service, section comfort capacity and train supply
     # -------------------------------------------------------------------------
-    "PT_HEADWAY_BASELINE": 20.0,  # Baseline interval between PT services (minutes).
+    "PT_HEADWAY_BASELINE": 30.0,  # Baseline interval between PT services (minutes).    
     # Package headway reductions and capacity increases are configured in stages.py.
     # Section comfort thresholds (persons/peak hour).
     # Adopted 120,000-passenger daily count * PT peak share; thresholds do not grow with demand.
@@ -97,11 +97,11 @@ NOMINAL_PARAMS = {
     # -------------------------------------------------------------------------
     "C_TT_CAR": 23.30,  # Car travel-time value, including peak congestion delay (CHF/person-hour).
     "C_TT_PT": 14.40,  # PT in-vehicle time value (CHF/person-hour).
-    "C_TT_PT_WAITING": 26.52,  # Initial and transfer waiting-time value (CHF/person-hour).
-    "C_TT_PT_ACCESS": 26.52,  # PT access and egress walking/cycling time value (CHF/person-hour).
-    "C_TT_PT_TRANSFER": 26.52,  # Physical transfer-walking time value (CHF/person-hour); excludes waiting.
+    "C_TT_PT_WAITING": 21.60,  # Initial and transfer waiting-time value (CHF/person-hour).
+    "C_TT_PT_ACCESS": 21.60,  # PT access and egress walking/cycling time value (CHF/person-hour).
+    "C_TT_PT_TRANSFER": 21.60,  # Physical transfer-walking time value (CHF/person-hour); excludes waiting.
     # Active-mode time is valued per person-hour, like PT/car passenger time.
-        "C_TT_BIKE": 26.70,  # Cycling value of time (CHF/person-hour)
+    "C_TT_BIKE": 26.70,  # Cycling value of time (CHF/person-hour)
     "C_TT_WALK": 21.10,  # Walking value of time (CHF/person-hour)
 
     # -------------------------------------------------------------------------

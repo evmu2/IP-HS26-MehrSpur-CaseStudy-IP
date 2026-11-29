@@ -81,7 +81,7 @@ DEFAULT_TRIGGERS = {
     # capacity. The action threshold is separate from comfort capacity.
     "trigger2": {
         "signpost":        "congestion_delay_hours",
-        "threshold":       682_000,
+        "threshold":       682000,
         "persistence":     2,
         # Implementation lead time for the Stage 2 add-on.
         "lead_time":       6,
@@ -127,14 +127,14 @@ PLAN_DEFINITIONS = {
     "staged1": {
         "name": "Staged 1",
         "initial_packages": [],
-        "stations": {"type": "fixed", "opening_year": 8},
+        "stations": {"type": "fixed", "opening_year": 5},
         "tunnel": {"type": "fixed", "opening_year": 11},
     },
     "staged2": {
         "name": "Staged 2",
         "initial_packages": [],
-        "stations": {"type": "fixed", "opening_year": 6},
-        "tunnel": {"type": "fixed", "opening_year": 15},
+        "stations": {"type": "fixed", "opening_year": 10},
+        "tunnel": {"type": "fixed", "opening_year": 20},
     },
     "flexible": {
         "name": "Flexible",

@@ -1,0 +1,7 @@
+﻿plan,Positive NPV and requirements met,Positive NPV only,Requirements met only,Neither
+baseline,0.0,0.0,23.5,76.5
+static1,88.0,12.0,0.0,0.0
+static2,95.5,4.5,0.0,0.0
+staged1,95.5,4.5,0.0,0.0
+staged2,95.5,4.5,0.0,0.0
+flexible,23.5,72.0,0.0,4.5

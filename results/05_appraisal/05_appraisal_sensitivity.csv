@@ -1,0 +1,41 @@
+﻿uncertainty,case,input_start,input_end,units,input_basis,plan,NPV_MCHF,change_from_nominal_MCHF
+C_TT_PT,P10,12.096,12.096,CHF/person-hour,Configured parameter input,static1,73.34537852968424,-3.637978807091713e-12
+C_TT_PT,P10,12.096,12.096,CHF/person-hour,Configured parameter input,static2,93.5149334310372,0.0
+C_TT_PT,P10,12.096,12.096,CHF/person-hour,Configured parameter input,staged1,77.45702610422086,-1.8189894035458565e-12
+C_TT_PT,P10,12.096,12.096,CHF/person-hour,Configured parameter input,staged2,61.22212863317691,0.0
+C_TT_PT,P10,12.096,12.096,CHF/person-hour,Configured parameter input,flexible,19.35058893327914,0.0
+C_TT_PT,P90,16.704,16.704,CHF/person-hour,Configured parameter input,static1,73.34537852968606,-1.8189894035458565e-12
+C_TT_PT,P90,16.704,16.704,CHF/person-hour,Configured parameter input,static2,93.51493343103539,-1.8189894035458565e-12
+C_TT_PT,P90,16.704,16.704,CHF/person-hour,Configured parameter input,staged1,77.45702610422086,-1.8189894035458565e-12
+C_TT_PT,P90,16.704,16.704,CHF/person-hour,Configured parameter input,staged2,61.22212863317509,-1.8189894035458565e-12
+C_TT_PT,P90,16.704,16.704,CHF/person-hour,Configured parameter input,flexible,19.350588933277322,-1.8189894035458565e-12
+C_TT_CAR,P10,19.572,19.572,CHF/person-hour,Configured parameter input,static1,72.68065169592955,-0.6647268337583228
+C_TT_CAR,P10,19.572,19.572,CHF/person-hour,Configured parameter input,static2,92.80222680271436,-0.7127066283228487
+C_TT_CAR,P10,19.572,19.572,CHF/person-hour,Configured parameter input,staged1,76.87271650793991,-0.5843095962827647
+C_TT_CAR,P10,19.572,19.572,CHF/person-hour,Configured parameter input,staged2,60.78245289404731,-0.4396757391295978
+C_TT_CAR,P10,19.572,19.572,CHF/person-hour,Configured parameter input,flexible,19.228989251592793,-0.12159968168634805
+C_TT_CAR,P90,27.028,27.028,CHF/person-hour,Configured parameter input,static1,74.01010536344074,0.6647268337528658
+C_TT_CAR,P90,27.028,27.028,CHF/person-hour,Configured parameter input,static2,94.22764005935824,0.7127066283210297
+C_TT_CAR,P90,27.028,27.028,CHF/person-hour,Configured parameter input,staged1,78.04133570050362,0.5843095962809457
+C_TT_CAR,P90,27.028,27.028,CHF/person-hour,Configured parameter input,staged2,61.661804372306506,0.4396757391295978
+C_TT_CAR,P90,27.028,27.028,CHF/person-hour,Configured parameter input,flexible,19.47218861496367,0.12159968168452906
+CO2_VALUE_CHF_PER_TONNE,P10,97.96497809761345,97.96497809761345,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,static1,73.08027116792982,-0.26510736175805505
+CO2_VALUE_CHF_PER_TONNE,P10,97.96497809761345,97.96497809761345,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,static2,93.21017638822559,-0.304757042811616
+CO2_VALUE_CHF_PER_TONNE,P10,97.96497809761345,97.96497809761345,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,staged1,77.22216813938394,-0.23485796483873855
+CO2_VALUE_CHF_PER_TONNE,P10,97.96497809761345,97.96497809761345,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,staged2,61.068732677256776,-0.1533959559201321
+CO2_VALUE_CHF_PER_TONNE,P10,97.96497809761345,97.96497809761345,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,flexible,19.41189426876008,0.061305335480938083
+CO2_VALUE_CHF_PER_TONNE,P90,179.86699581235047,179.86699581235047,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,static1,73.94069553858208,0.5953170088941988
+CO2_VALUE_CHF_PER_TONNE,P90,179.86699581235047,179.86699581235047,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,static2,94.19928655487274,0.6843531238355354
+CO2_VALUE_CHF_PER_TONNE,P90,179.86699581235047,179.86699581235047,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,staged1,77.98441598965655,0.5273898854338768
+CO2_VALUE_CHF_PER_TONNE,P90,179.86699581235047,179.86699581235047,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,staged2,61.566589915017175,0.3444612818402675
+CO2_VALUE_CHF_PER_TONNE,P90,179.86699581235047,179.86699581235047,CHF/tonne CO2,Reference-year value (2015); calendar escalation applied,flexible,19.21292354101388,-0.1376653922652622
+NUMBER_OF_PEAK_HOURS,P10,3.0,3.0,hours/day,Configured parameter input,static1,72.30674285194254,-1.038635677745333
+NUMBER_OF_PEAK_HOURS,P10,3.0,3.0,hours/day,Configured parameter input,static2,92.40132932428241,-1.1136041067547922
+NUMBER_OF_PEAK_HOURS,P10,3.0,3.0,hours/day,Configured parameter input,staged1,76.54404236003393,-0.9129837441887503
+NUMBER_OF_PEAK_HOURS,P10,3.0,3.0,hours/day,Configured parameter input,staged2,60.53513529078373,-0.6869933423931798
+NUMBER_OF_PEAK_HOURS,P10,3.0,3.0,hours/day,Configured parameter input,flexible,17.11316916898795,-2.2374197642911895
+NUMBER_OF_PEAK_HOURS,P90,5.0,5.0,hours/day,Configured parameter input,static1,74.38401420742775,1.038635677739876
+NUMBER_OF_PEAK_HOURS,P90,5.0,5.0,hours/day,Configured parameter input,static2,94.62853753779018,1.1136041067529732
+NUMBER_OF_PEAK_HOURS,P90,5.0,5.0,hours/day,Configured parameter input,staged1,78.37000984841143,0.9129837441887503
+NUMBER_OF_PEAK_HOURS,P90,5.0,5.0,hours/day,Configured parameter input,staged2,61.90912197556827,0.6869933423913608
+NUMBER_OF_PEAK_HOURS,P90,5.0,5.0,hours/day,Configured parameter input,flexible,19.540588435913378,0.1899995026342367

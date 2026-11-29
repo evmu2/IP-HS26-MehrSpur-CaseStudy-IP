@@ -232,7 +232,7 @@ PACKAGES = {
             "capital_share": 0.60,  # Fraction of actual capital paid eligible for residual value.
             # Total construction emissions (tonnes CO2e), spread over construction years.
             # Pre-horizon emissions are charged at time zero; omitted entries mean zero.
-            # "construction_co2_tonnes": 0.0,  # Add a project-specific total when available.
+            "construction_co2_tonnes": 2500.0,  # Add a project-specific total when available.
         },
     },
 
@@ -289,7 +289,7 @@ PACKAGES = {
             "capital_cost_chf": 2_780_000,  # Stage-2 add-on CAPEX (CHF).
             "lifetime_years": 80,  # Service life of the share valued below (years).
             "capital_share": 0.60,  # Fraction of actual capital paid eligible for residual value.
-            "construction_co2_tonnes": 0,  # Total construction emissions (tonnes CO2e).
+            "construction_co2_tonnes": 1500.0,  # Total construction emissions (tonnes CO2e).
         },
     },
 }
