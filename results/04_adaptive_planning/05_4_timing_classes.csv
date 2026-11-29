@@ -2,7 +2,7 @@
 Initial shortfall; opens,0.0,0.0
 Initial shortfall; not opened,0.0,0.0
 Opens by first failure,0.0,0.0
-Opens after first failure,71.5,61.0
-Reference failure; not opened,4.0,14.5
-Opens without reference failure,24.5,20.0
-No reference failure or opening,0.0,4.5
+Opens after first failure,72.5,53.5
+Reference failure; not opened,4.0,23.0
+Opens without reference failure,23.5,17.0
+No reference failure or opening,0.0,6.5
