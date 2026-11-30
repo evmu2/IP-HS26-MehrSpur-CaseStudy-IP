@@ -289,7 +289,7 @@ PACKAGES = {
             "capital_cost_chf": 2_780_000,  # Stage-2 add-on CAPEX (CHF).
             "lifetime_years": 80,  # Service life of the share valued below (years).
             "capital_share": 0.60,  # Fraction of actual capital paid eligible for residual value.
-            "construction_co2_tonnes": 1500.0,  # Total construction emissions (tonnes CO2e).
+            "construction_co2_tonnes": 50.0,  # Stage 2 = Additional buses + bike spaces; KBOB-based estimate 10–50 t, upper bound used (conservative) - Total construction emissions (tonnes CO2e).
         },
     },
 }
