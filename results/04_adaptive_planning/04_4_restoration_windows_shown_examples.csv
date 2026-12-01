@@ -1,8 +1,9 @@
 ﻿scenario,source_state,target_state,package,transition,window_number,opening_window_start,opening_window_end,restorable_years,construction_years,decision_by_window_start,last_restoration_decision_year,earliest_rule_decision_year,earliest_rule_opening_year,reachable_from_new_monitoring,whole_window_reachable,continues_to_horizon
 2,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,28,9,4,16,24,3,7,True,True,False
-118,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,25,6,4,16,21,3,7,True,True,False
-156,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,40,21,4,16,36,3,7,True,True,True
-44,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,29,10,4,16,25,3,7,True,True,False
-86,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,39,40,2,4,35,36,3,7,True,True,True
-199,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,31,12,4,16,27,3,7,True,True,False
-86,1,3,2,Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal)  → Stages 1 + 2 - Forch bus and hub improvements,1,20,38,19,6,14,32,3,9,True,True,False
+197,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,23,4,4,16,19,3,7,True,True,False
+45,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,20,25,6,4,16,21,3,7,True,True,False
+66,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,25,33,9,4,21,29,3,7,True,True,False
+65,0,1,1,Stage 0 – Baseline Network → Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal) ,1,32,39,8,4,28,35,3,7,True,True,False
+66,1,3,2,Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal)  → Stages 1 + 2 - Forch bus and hub improvements,1,23,24,2,6,17,18,3,9,True,True,False
+65,1,3,2,Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal)  → Stages 1 + 2 - Forch bus and hub improvements,1,30,31,2,6,24,25,3,9,True,True,False
+188,1,3,2,Stage 1 – Additional Bus from Forch to Maur (drives further to Glattal)  → Stages 1 + 2 - Forch bus and hub improvements,1,40,40,1,6,34,34,3,9,True,True,True

@@ -1,9 +1,9 @@
 ﻿index,value,limit,passed
-total_benefit_mae,20877.538085675238,1000000.0,True
-total_benefit_p95_error,49891.77061446904,5000000.0,True
+total_benefit_mae,14712.951570248604,1000000.0,True
+total_benefit_p95_error,44713.335011696814,5000000.0,True
 material_total_sign_errors,0.0,0.0,True
 material_component_failures,0.0,0.0,True
-maximum_mode_share_error_pp,0.05836518584010353,1.0,True
-median_mode_share_error_pp,0.00700962797569038,0.25,True
-maximum_section_load_relative_error,0.003396343396877642,0.03,True
-median_section_load_relative_error,0.0008865681761299369,0.01,True
+maximum_mode_share_error_pp,0.044578639867576264,1.0,True
+median_mode_share_error_pp,0.005318583769237106,0.25,True
+maximum_section_load_relative_error,0.0018424360271625743,0.03,True
+median_section_load_relative_error,0.0004997709031063335,0.01,True

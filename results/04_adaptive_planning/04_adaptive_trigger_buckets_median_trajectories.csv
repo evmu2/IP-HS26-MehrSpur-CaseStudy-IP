@@ -1,401 +1,401 @@
 ﻿package,opening_cohort,year,indicator,median
-Stage 1,No opening,1,section_combined_daily,5451.165716596543
-Stage 1,No opening,2,section_combined_daily,5455.369467202249
-Stage 1,No opening,3,section_combined_daily,5459.73722340653
-Stage 1,No opening,4,section_combined_daily,5464.3267962450045
-Stage 1,No opening,5,section_combined_daily,5469.205541258977
-Stage 1,No opening,6,section_combined_daily,5474.4458961240725
-Stage 1,No opening,7,section_combined_daily,5480.1432777522205
-Stage 1,No opening,8,section_combined_daily,5486.414520838965
-Stage 1,No opening,9,section_combined_daily,5493.4002743534
-Stage 1,No opening,10,section_combined_daily,5501.266059000933
-Stage 1,No opening,11,section_combined_daily,5510.693712377961
-Stage 1,No opening,12,section_combined_daily,5521.969082239559
-Stage 1,No opening,13,section_combined_daily,5535.086058791032
-Stage 1,No opening,14,section_combined_daily,5550.292569911316
-Stage 1,No opening,15,section_combined_daily,5567.785003672187
-Stage 1,No opening,16,section_combined_daily,5587.744957912677
-Stage 1,No opening,17,section_combined_daily,5608.226884438171
-Stage 1,No opening,18,section_combined_daily,5628.250041242784
-Stage 1,No opening,19,section_combined_daily,5649.0182646632165
-Stage 1,No opening,20,section_combined_daily,5668.189518973404
-Stage 1,No opening,21,section_combined_daily,5690.140330523894
-Stage 1,No opening,22,section_combined_daily,5711.7915426826785
-Stage 1,No opening,23,section_combined_daily,5732.6416031839635
-Stage 1,No opening,24,section_combined_daily,5752.28812245887
-Stage 1,No opening,25,section_combined_daily,5770.4613917335755
-Stage 1,No opening,26,section_combined_daily,5787.030194957056
-Stage 1,No opening,27,section_combined_daily,5801.303992129982
-Stage 1,No opening,28,section_combined_daily,5813.349654786887
-Stage 1,No opening,29,section_combined_daily,5824.234195936893
-Stage 1,No opening,30,section_combined_daily,5834.104939383944
-Stage 1,No opening,31,section_combined_daily,5843.113322872181
-Stage 1,No opening,32,section_combined_daily,5851.403014952988
-Stage 1,No opening,33,section_combined_daily,5859.103279922391
-Stage 1,No opening,34,section_combined_daily,5866.326177062529
-Stage 1,No opening,35,section_combined_daily,5873.166262234298
-Stage 1,No opening,36,section_combined_daily,5879.701739742572
-Stage 1,No opening,37,section_combined_daily,5885.996323757688
-Stage 1,No opening,38,section_combined_daily,5892.101334221327
-Stage 1,No opening,39,section_combined_daily,5898.057749794022
-Stage 1,No opening,40,section_combined_daily,5903.898074436358
-Stage 1,No opening,1,pt_share,0.16664526628461643
-Stage 1,No opening,2,pt_share,0.16678828143566887
-Stage 1,No opening,3,pt_share,0.16692820573436
-Stage 1,No opening,4,pt_share,0.1670641716021568
-Stage 1,No opening,5,pt_share,0.16719508561029828
-Stage 1,No opening,6,pt_share,0.16731957984492996
-Stage 1,No opening,7,pt_share,0.16743793165097226
-Stage 1,No opening,8,pt_share,0.16754817575620057
-Stage 1,No opening,9,pt_share,0.16765695537445258
-Stage 1,No opening,10,pt_share,0.16775682221223914
-Stage 1,No opening,11,pt_share,0.16784568245360476
-Stage 1,No opening,12,pt_share,0.1679213997358407
-Stage 1,No opening,13,pt_share,0.16798176951948413
-Stage 1,No opening,14,pt_share,0.168024719647506
-Stage 1,No opening,15,pt_share,0.16804860296057444
-Stage 1,No opening,16,pt_share,0.1680525698148587
-Stage 1,No opening,17,pt_share,0.16803697175565196
-Stage 1,No opening,18,pt_share,0.16800370424033578
-Stage 1,No opening,19,pt_share,0.1679563660829232
-Stage 1,No opening,20,pt_share,0.16790012377176575
-Stage 1,No opening,21,pt_share,0.1678412376931235
-Stage 1,No opening,22,pt_share,0.1677863202636376
-Stage 1,No opening,23,pt_share,0.16774150193168996
-Stage 1,No opening,24,pt_share,0.16771172022751218
-Stage 1,No opening,25,pt_share,0.16769844589512856
-Stage 1,No opening,26,pt_share,0.16772357963083473
-Stage 1,No opening,27,pt_share,0.1677583366746072
-Stage 1,No opening,28,pt_share,0.1678022887807244
-Stage 1,No opening,29,pt_share,0.16785462942099272
-Stage 1,No opening,30,pt_share,0.16791435265074806
-Stage 1,No opening,31,pt_share,0.16798039304657225
-Stage 1,No opening,32,pt_share,0.16805172117829265
-Stage 1,No opening,33,pt_share,0.16812739972428714
-Stage 1,No opening,34,pt_share,0.16820660968613865
-Stage 1,No opening,35,pt_share,0.16828865643266605
-Stage 1,No opening,36,pt_share,0.1683729636312355
-Stage 1,No opening,37,pt_share,0.16845902146796024
-Stage 1,No opening,38,pt_share,0.16854624335888765
-Stage 1,No opening,39,pt_share,0.16864573727935062
-Stage 1,No opening,40,pt_share,0.16878338677807023
-Stage 1,Medium opening (Y16–Y25),1,section_combined_daily,5451.165716596543
-Stage 1,Medium opening (Y16–Y25),2,section_combined_daily,5463.3969153151975
-Stage 1,Medium opening (Y16–Y25),3,section_combined_daily,5476.400889287521
-Stage 1,Medium opening (Y16–Y25),4,section_combined_daily,5489.958068166556
-Stage 1,Medium opening (Y16–Y25),5,section_combined_daily,5505.0657122426755
-Stage 1,Medium opening (Y16–Y25),6,section_combined_daily,5522.497440822348
-Stage 1,Medium opening (Y16–Y25),7,section_combined_daily,5543.001793924183
-Stage 1,Medium opening (Y16–Y25),8,section_combined_daily,5562.634351862314
-Stage 1,Medium opening (Y16–Y25),9,section_combined_daily,5587.501201984768
-Stage 1,Medium opening (Y16–Y25),10,section_combined_daily,5614.253355955701
-Stage 1,Medium opening (Y16–Y25),11,section_combined_daily,5651.223047371806
-Stage 1,Medium opening (Y16–Y25),12,section_combined_daily,5688.654857998394
-Stage 1,Medium opening (Y16–Y25),13,section_combined_daily,5731.085402064003
-Stage 1,Medium opening (Y16–Y25),14,section_combined_daily,5780.055705830529
-Stage 1,Medium opening (Y16–Y25),15,section_combined_daily,5841.2500236568685
-Stage 1,Medium opening (Y16–Y25),16,section_combined_daily,5914.480914718693
-Stage 1,Medium opening (Y16–Y25),17,section_combined_daily,5996.467765523111
-Stage 1,Medium opening (Y16–Y25),18,section_combined_daily,6080.081825762675
-Stage 1,Medium opening (Y16–Y25),19,section_combined_daily,6168.9062815341
-Stage 1,Medium opening (Y16–Y25),20,section_combined_daily,6262.23280025537
-Stage 1,Medium opening (Y16–Y25),21,section_combined_daily,6361.095575659262
-Stage 1,Medium opening (Y16–Y25),22,section_combined_daily,6461.876864390659
-Stage 1,Medium opening (Y16–Y25),23,section_combined_daily,6602.354895305351
-Stage 1,Medium opening (Y16–Y25),24,section_combined_daily,6777.918302809866
-Stage 1,Medium opening (Y16–Y25),25,section_combined_daily,6857.976466713577
-Stage 1,Medium opening (Y16–Y25),26,section_combined_daily,6927.884938438037
-Stage 1,Medium opening (Y16–Y25),27,section_combined_daily,6988.386328391396
-Stage 1,Medium opening (Y16–Y25),28,section_combined_daily,7042.861796251249
-Stage 1,Medium opening (Y16–Y25),29,section_combined_daily,7089.335816530995
-Stage 1,Medium opening (Y16–Y25),30,section_combined_daily,7128.342475045037
-Stage 1,Medium opening (Y16–Y25),31,section_combined_daily,7201.927229384239
-Stage 1,Medium opening (Y16–Y25),32,section_combined_daily,7229.7688733449895
-Stage 1,Medium opening (Y16–Y25),33,section_combined_daily,7255.660565883985
-Stage 1,Medium opening (Y16–Y25),34,section_combined_daily,7279.419658747933
-Stage 1,Medium opening (Y16–Y25),35,section_combined_daily,7298.503378099973
-Stage 1,Medium opening (Y16–Y25),36,section_combined_daily,7318.974703697013
-Stage 1,Medium opening (Y16–Y25),37,section_combined_daily,7337.401272950083
-Stage 1,Medium opening (Y16–Y25),38,section_combined_daily,7353.7083781807405
-Stage 1,Medium opening (Y16–Y25),39,section_combined_daily,7368.999822426666
-Stage 1,Medium opening (Y16–Y25),40,section_combined_daily,7388.161334003902
-Stage 1,Medium opening (Y16–Y25),1,pt_share,0.16664526628461643
-Stage 1,Medium opening (Y16–Y25),2,pt_share,0.16703239697041852
-Stage 1,Medium opening (Y16–Y25),3,pt_share,0.1674190217903475
-Stage 1,Medium opening (Y16–Y25),4,pt_share,0.1678049631238364
-Stage 1,Medium opening (Y16–Y25),5,pt_share,0.16818999852916783
-Stage 1,Medium opening (Y16–Y25),6,pt_share,0.1685738509393131
-Stage 1,Medium opening (Y16–Y25),7,pt_share,0.16895617768714283
-Stage 1,Medium opening (Y16–Y25),8,pt_share,0.16933655891932184
-Stage 1,Medium opening (Y16–Y25),9,pt_share,0.16971448657464566
-Stage 1,Medium opening (Y16–Y25),10,pt_share,0.17008935607507902
-Stage 1,Medium opening (Y16–Y25),11,pt_share,0.17047780657398237
-Stage 1,Medium opening (Y16–Y25),12,pt_share,0.1708645641114459
-Stage 1,Medium opening (Y16–Y25),13,pt_share,0.17125588668277816
-Stage 1,Medium opening (Y16–Y25),14,pt_share,0.17164891094886556
-Stage 1,Medium opening (Y16–Y25),15,pt_share,0.17200865068941704
-Stage 1,Medium opening (Y16–Y25),16,pt_share,0.17243867409872615
-Stage 1,Medium opening (Y16–Y25),17,pt_share,0.17285569740155607
-Stage 1,Medium opening (Y16–Y25),18,pt_share,0.17324953706496155
-Stage 1,Medium opening (Y16–Y25),19,pt_share,0.17361316390102266
-Stage 1,Medium opening (Y16–Y25),20,pt_share,0.17394832883539577
-Stage 1,Medium opening (Y16–Y25),21,pt_share,0.1742903900166317
-Stage 1,Medium opening (Y16–Y25),22,pt_share,0.17516739096507372
-Stage 1,Medium opening (Y16–Y25),23,pt_share,0.1783618348457646
-Stage 1,Medium opening (Y16–Y25),24,pt_share,0.18078500208363052
-Stage 1,Medium opening (Y16–Y25),25,pt_share,0.18208053770799426
-Stage 1,Medium opening (Y16–Y25),26,pt_share,0.18245809731453738
-Stage 1,Medium opening (Y16–Y25),27,pt_share,0.182821246553094
-Stage 1,Medium opening (Y16–Y25),28,pt_share,0.18314817839429243
-Stage 1,Medium opening (Y16–Y25),29,pt_share,0.18375962440129492
-Stage 1,Medium opening (Y16–Y25),30,pt_share,0.18474666248362964
-Stage 1,Medium opening (Y16–Y25),31,pt_share,0.18521054490430294
-Stage 1,Medium opening (Y16–Y25),32,pt_share,0.1859971405778697
-Stage 1,Medium opening (Y16–Y25),33,pt_share,0.18639371794174953
-Stage 1,Medium opening (Y16–Y25),34,pt_share,0.186802395015831
-Stage 1,Medium opening (Y16–Y25),35,pt_share,0.1871881911632452
-Stage 1,Medium opening (Y16–Y25),36,pt_share,0.1876236468228121
-Stage 1,Medium opening (Y16–Y25),37,pt_share,0.18808346745098697
-Stage 1,Medium opening (Y16–Y25),38,pt_share,0.18853074848056947
-Stage 1,Medium opening (Y16–Y25),39,pt_share,0.18899173363430266
-Stage 1,Medium opening (Y16–Y25),40,pt_share,0.18945598034327515
-Stage 1,Late opening (> Y25),1,section_combined_daily,5451.165716596543
-Stage 1,Late opening (> Y25),2,section_combined_daily,5459.195277543657
-Stage 1,Late opening (> Y25),3,section_combined_daily,5467.696614164519
-Stage 1,Late opening (> Y25),4,section_combined_daily,5476.801265769678
-Stage 1,Late opening (> Y25),5,section_combined_daily,5486.67007486603
-Stage 1,Late opening (> Y25),6,section_combined_daily,5497.526355755284
-Stage 1,Late opening (> Y25),7,section_combined_daily,5509.583337610268
-Stage 1,Late opening (> Y25),8,section_combined_daily,5522.3903115839585
-Stage 1,Late opening (> Y25),9,section_combined_daily,5536.388286230844
-Stage 1,Late opening (> Y25),10,section_combined_daily,5553.065999744926
-Stage 1,Late opening (> Y25),11,section_combined_daily,5575.450357990576
-Stage 1,Late opening (> Y25),12,section_combined_daily,5601.334620768651
-Stage 1,Late opening (> Y25),13,section_combined_daily,5627.407711224454
-Stage 1,Late opening (> Y25),14,section_combined_daily,5658.750403013673
-Stage 1,Late opening (> Y25),15,section_combined_daily,5694.739880847575
-Stage 1,Late opening (> Y25),16,section_combined_daily,5729.805726559387
-Stage 1,Late opening (> Y25),17,section_combined_daily,5777.9694748690035
-Stage 1,Late opening (> Y25),18,section_combined_daily,5825.808088016931
-Stage 1,Late opening (> Y25),19,section_combined_daily,5876.556139714696
-Stage 1,Late opening (> Y25),20,section_combined_daily,5930.9760981894615
-Stage 1,Late opening (> Y25),21,section_combined_daily,5986.472584998827
-Stage 1,Late opening (> Y25),22,section_combined_daily,6036.464721254013
-Stage 1,Late opening (> Y25),23,section_combined_daily,6088.498111488048
-Stage 1,Late opening (> Y25),24,section_combined_daily,6135.97212555827
-Stage 1,Late opening (> Y25),25,section_combined_daily,6176.274741940754
-Stage 1,Late opening (> Y25),26,section_combined_daily,6215.139982382683
-Stage 1,Late opening (> Y25),27,section_combined_daily,6250.154122699714
-Stage 1,Late opening (> Y25),28,section_combined_daily,6402.555052206591
-Stage 1,Late opening (> Y25),29,section_combined_daily,6430.210151224996
-Stage 1,Late opening (> Y25),30,section_combined_daily,6455.019138434765
-Stage 1,Late opening (> Y25),31,section_combined_daily,6477.335391291378
-Stage 1,Late opening (> Y25),32,section_combined_daily,6497.5651335325
-Stage 1,Late opening (> Y25),33,section_combined_daily,6511.941908949069
-Stage 1,Late opening (> Y25),34,section_combined_daily,6523.835388250456
-Stage 1,Late opening (> Y25),35,section_combined_daily,6544.5406816651275
-Stage 1,Late opening (> Y25),36,section_combined_daily,6556.436011886657
-Stage 1,Late opening (> Y25),37,section_combined_daily,6570.984456165723
-Stage 1,Late opening (> Y25),38,section_combined_daily,6588.508357781717
-Stage 1,Late opening (> Y25),39,section_combined_daily,6599.421208647813
-Stage 1,Late opening (> Y25),40,section_combined_daily,6606.699407062846
-Stage 1,Late opening (> Y25),1,pt_share,0.16664526628461643
-Stage 1,Late opening (> Y25),2,pt_share,0.16691449977976394
-Stage 1,Late opening (> Y25),3,pt_share,0.1671827423932375
-Stage 1,Late opening (> Y25),4,pt_share,0.167449707423809
-Stage 1,Late opening (> Y25),5,pt_share,0.16771582279565084
-Stage 1,Late opening (> Y25),6,pt_share,0.16798155333106896
-Stage 1,Late opening (> Y25),7,pt_share,0.16824602198727975
-Stage 1,Late opening (> Y25),8,pt_share,0.168508872833794
-Stage 1,Late opening (> Y25),9,pt_share,0.1687717989150459
-Stage 1,Late opening (> Y25),10,pt_share,0.16903278095914856
-Stage 1,Late opening (> Y25),11,pt_share,0.16927808299647729
-Stage 1,Late opening (> Y25),12,pt_share,0.16952206503137868
-Stage 1,Late opening (> Y25),13,pt_share,0.1697613141770491
-Stage 1,Late opening (> Y25),14,pt_share,0.16997833768695458
-Stage 1,Late opening (> Y25),15,pt_share,0.17018344761497062
-Stage 1,Late opening (> Y25),16,pt_share,0.1703785127336451
-Stage 1,Late opening (> Y25),17,pt_share,0.17058528036335513
-Stage 1,Late opening (> Y25),18,pt_share,0.17072583190616308
-Stage 1,Late opening (> Y25),19,pt_share,0.1708542861082938
-Stage 1,Late opening (> Y25),20,pt_share,0.17103515634183591
-Stage 1,Late opening (> Y25),21,pt_share,0.17113871194503283
-Stage 1,Late opening (> Y25),22,pt_share,0.17125746876121534
-Stage 1,Late opening (> Y25),23,pt_share,0.17138608162735253
-Stage 1,Late opening (> Y25),24,pt_share,0.17154434764107873
-Stage 1,Late opening (> Y25),25,pt_share,0.17172603720985108
-Stage 1,Late opening (> Y25),26,pt_share,0.1732069067031468
-Stage 1,Late opening (> Y25),27,pt_share,0.17464233114883554
-Stage 1,Late opening (> Y25),28,pt_share,0.17676395096995207
-Stage 1,Late opening (> Y25),29,pt_share,0.17711053036667346
-Stage 1,Late opening (> Y25),30,pt_share,0.17842281348326994
-Stage 1,Late opening (> Y25),31,pt_share,0.17864663848286683
-Stage 1,Late opening (> Y25),32,pt_share,0.17894468926190693
-Stage 1,Late opening (> Y25),33,pt_share,0.17927713461767503
-Stage 1,Late opening (> Y25),34,pt_share,0.1802269602528984
-Stage 1,Late opening (> Y25),35,pt_share,0.18058557032870348
-Stage 1,Late opening (> Y25),36,pt_share,0.18086615200256892
-Stage 1,Late opening (> Y25),37,pt_share,0.18114485725466806
-Stage 1,Late opening (> Y25),38,pt_share,0.18148242313380533
-Stage 1,Late opening (> Y25),39,pt_share,0.18171650631256267
-Stage 1,Late opening (> Y25),40,pt_share,0.18208914120912675
-Stage 2,No opening,1,congestion_delay_hours,616451.1525585918
-Stage 2,No opening,2,congestion_delay_hours,615775.8738469257
-Stage 2,No opening,3,congestion_delay_hours,615104.9062812801
-Stage 2,No opening,4,congestion_delay_hours,614500.2256818153
-Stage 2,No opening,5,congestion_delay_hours,614013.7574539675
-Stage 2,No opening,6,congestion_delay_hours,613605.4926611797
-Stage 2,No opening,7,congestion_delay_hours,613403.611230897
-Stage 2,No opening,8,congestion_delay_hours,613376.5118547416
-Stage 2,No opening,9,congestion_delay_hours,613353.2405215899
-Stage 2,No opening,10,congestion_delay_hours,613379.3451485153
-Stage 2,No opening,11,congestion_delay_hours,614081.966213192
-Stage 2,No opening,12,congestion_delay_hours,615035.7577251247
-Stage 2,No opening,13,congestion_delay_hours,615892.9557054862
-Stage 2,No opening,14,congestion_delay_hours,618059.7489772864
-Stage 2,No opening,15,congestion_delay_hours,620764.9634624603
-Stage 2,No opening,16,congestion_delay_hours,622929.2784505148
-Stage 2,No opening,17,congestion_delay_hours,626409.4720851565
-Stage 2,No opening,18,congestion_delay_hours,630794.1845653107
-Stage 2,No opening,19,congestion_delay_hours,636222.3217396562
-Stage 2,No opening,20,congestion_delay_hours,641617.456602367
-Stage 2,No opening,21,congestion_delay_hours,645625.2878937433
-Stage 2,No opening,22,congestion_delay_hours,650908.5558991125
-Stage 2,No opening,23,congestion_delay_hours,653245.1170678942
-Stage 2,No opening,24,congestion_delay_hours,656528.3309048335
-Stage 2,No opening,25,congestion_delay_hours,654651.7291007423
-Stage 2,No opening,26,congestion_delay_hours,654763.4414442098
-Stage 2,No opening,27,congestion_delay_hours,655083.7886514608
-Stage 2,No opening,28,congestion_delay_hours,655858.0097488608
-Stage 2,No opening,29,congestion_delay_hours,655658.880087641
-Stage 2,No opening,30,congestion_delay_hours,651545.7482016776
-Stage 2,No opening,31,congestion_delay_hours,652181.0209526657
-Stage 2,No opening,32,congestion_delay_hours,652577.7053298153
-Stage 2,No opening,33,congestion_delay_hours,650115.929276276
-Stage 2,No opening,34,congestion_delay_hours,650191.4806227464
-Stage 2,No opening,35,congestion_delay_hours,650320.8568952504
-Stage 2,No opening,36,congestion_delay_hours,650352.9925310664
-Stage 2,No opening,37,congestion_delay_hours,650258.3323386253
-Stage 2,No opening,38,congestion_delay_hours,649140.9962098541
-Stage 2,No opening,39,congestion_delay_hours,648200.392401392
-Stage 2,No opening,40,congestion_delay_hours,647675.6502128771
-Stage 2,No opening,1,pt_share,0.16664526628461643
-Stage 2,No opening,2,pt_share,0.16698686598156093
-Stage 2,No opening,3,pt_share,0.16732578657174096
-Stage 2,No opening,4,pt_share,0.1676612408339597
-Stage 2,No opening,5,pt_share,0.1679922372238485
-Stage 2,No opening,6,pt_share,0.16831751716281873
-Stage 2,No opening,7,pt_share,0.1686322143495251
-Stage 2,No opening,8,pt_share,0.16893600760821534
-Stage 2,No opening,9,pt_share,0.1692262279752301
-Stage 2,No opening,10,pt_share,0.16949974200615908
-Stage 2,No opening,11,pt_share,0.16975298316901483
-Stage 2,No opening,12,pt_share,0.16998347215054818
-Stage 2,No opening,13,pt_share,0.17021345645542063
-Stage 2,No opening,14,pt_share,0.17044375103625847
-Stage 2,No opening,15,pt_share,0.1706229111654002
-Stage 2,No opening,16,pt_share,0.17075865748411176
-Stage 2,No opening,17,pt_share,0.1708645578871653
-Stage 2,No opening,18,pt_share,0.17094371247449328
-Stage 2,No opening,19,pt_share,0.1710018506937572
-Stage 2,No opening,20,pt_share,0.17111729893572894
-Stage 2,No opening,21,pt_share,0.1712635509146138
-Stage 2,No opening,22,pt_share,0.17143998225974638
-Stage 2,No opening,23,pt_share,0.17164774754516074
-Stage 2,No opening,24,pt_share,0.17185840035635103
-Stage 2,No opening,25,pt_share,0.17207284115614563
-Stage 2,No opening,26,pt_share,0.17229159737541444
-Stage 2,No opening,27,pt_share,0.17251483719342284
-Stage 2,No opening,28,pt_share,0.1738793101205432
-Stage 2,No opening,29,pt_share,0.17671377119592074
-Stage 2,No opening,30,pt_share,0.1791010837857861
-Stage 2,No opening,31,pt_share,0.179342073462275
-Stage 2,No opening,32,pt_share,0.17958743132723012
-Stage 2,No opening,33,pt_share,0.17983638849477188
-Stage 2,No opening,34,pt_share,0.18036591285045148
-Stage 2,No opening,35,pt_share,0.18079314667470442
-Stage 2,No opening,36,pt_share,0.1810439339343052
-Stage 2,No opening,37,pt_share,0.18129544776180065
-Stage 2,No opening,38,pt_share,0.18154755566826963
-Stage 2,No opening,39,pt_share,0.18183475929487747
-Stage 2,No opening,40,pt_share,0.18213408180450708
-Stage 2,Late opening (> Y25),1,congestion_delay_hours,616451.1525585918
-Stage 2,Late opening (> Y25),2,congestion_delay_hours,616120.368123354
-Stage 2,Late opening (> Y25),3,congestion_delay_hours,615885.519406286
-Stage 2,Late opening (> Y25),4,congestion_delay_hours,615773.5013797563
-Stage 2,Late opening (> Y25),5,congestion_delay_hours,615885.947596468
-Stage 2,Late opening (> Y25),6,congestion_delay_hours,616399.5147370248
-Stage 2,Late opening (> Y25),7,congestion_delay_hours,617222.2313844424
-Stage 2,Late opening (> Y25),8,congestion_delay_hours,618205.5938100627
-Stage 2,Late opening (> Y25),9,congestion_delay_hours,619472.9749061516
-Stage 2,Late opening (> Y25),10,congestion_delay_hours,621534.9641363845
-Stage 2,Late opening (> Y25),11,congestion_delay_hours,624070.7604777872
-Stage 2,Late opening (> Y25),12,congestion_delay_hours,627404.5062727189
-Stage 2,Late opening (> Y25),13,congestion_delay_hours,631789.7272007883
-Stage 2,Late opening (> Y25),14,congestion_delay_hours,636858.0701027571
-Stage 2,Late opening (> Y25),15,congestion_delay_hours,642815.3956743479
-Stage 2,Late opening (> Y25),16,congestion_delay_hours,650445.9532591184
-Stage 2,Late opening (> Y25),17,congestion_delay_hours,659528.8722214377
-Stage 2,Late opening (> Y25),18,congestion_delay_hours,669139.6445458326
-Stage 2,Late opening (> Y25),19,congestion_delay_hours,679916.234174987
-Stage 2,Late opening (> Y25),20,congestion_delay_hours,691035.3269796314
-Stage 2,Late opening (> Y25),21,congestion_delay_hours,701250.6432878647
-Stage 2,Late opening (> Y25),22,congestion_delay_hours,712533.6697457654
-Stage 2,Late opening (> Y25),23,congestion_delay_hours,717689.5174435115
-Stage 2,Late opening (> Y25),24,congestion_delay_hours,720944.0118764425
-Stage 2,Late opening (> Y25),25,congestion_delay_hours,725609.8852302101
-Stage 2,Late opening (> Y25),26,congestion_delay_hours,731472.2861888544
-Stage 2,Late opening (> Y25),27,congestion_delay_hours,737501.7134969531
-Stage 2,Late opening (> Y25),28,congestion_delay_hours,741352.2554899879
-Stage 2,Late opening (> Y25),29,congestion_delay_hours,745468.0142768493
-Stage 2,Late opening (> Y25),30,congestion_delay_hours,748673.7958358896
-Stage 2,Late opening (> Y25),31,congestion_delay_hours,746481.2477078114
-Stage 2,Late opening (> Y25),32,congestion_delay_hours,748517.0045805327
-Stage 2,Late opening (> Y25),33,congestion_delay_hours,749958.6370709176
-Stage 2,Late opening (> Y25),34,congestion_delay_hours,750920.3821572134
-Stage 2,Late opening (> Y25),35,congestion_delay_hours,751498.273234724
-Stage 2,Late opening (> Y25),36,congestion_delay_hours,751771.4519891666
-Stage 2,Late opening (> Y25),37,congestion_delay_hours,751804.170817764
-Stage 2,Late opening (> Y25),38,congestion_delay_hours,751648.0048971139
-Stage 2,Late opening (> Y25),39,congestion_delay_hours,751343.9961502592
-Stage 2,Late opening (> Y25),40,congestion_delay_hours,749791.7434362569
-Stage 2,Late opening (> Y25),1,pt_share,0.16664526628461643
-Stage 2,Late opening (> Y25),2,pt_share,0.16697441931348633
-Stage 2,Late opening (> Y25),3,pt_share,0.16730388139026528
-Stage 2,Late opening (> Y25),4,pt_share,0.16763370941991557
-Stage 2,Late opening (> Y25),5,pt_share,0.16796397456324041
-Stage 2,Late opening (> Y25),6,pt_share,0.16829476360377282
-Stage 2,Late opening (> Y25),7,pt_share,0.16862617880586425
-Stage 2,Late opening (> Y25),8,pt_share,0.16895833487209733
-Stage 2,Late opening (> Y25),9,pt_share,0.16928651633695516
-Stage 2,Late opening (> Y25),10,pt_share,0.16960855249516613
-Stage 2,Late opening (> Y25),11,pt_share,0.16992929499387116
-Stage 2,Late opening (> Y25),12,pt_share,0.17024593463821042
-Stage 2,Late opening (> Y25),13,pt_share,0.17058216422299594
-Stage 2,Late opening (> Y25),14,pt_share,0.17091509576720373
-Stage 2,Late opening (> Y25),15,pt_share,0.17118575512884437
-Stage 2,Late opening (> Y25),16,pt_share,0.17156166157793135
-Stage 2,Late opening (> Y25),17,pt_share,0.1719426105579352
-Stage 2,Late opening (> Y25),18,pt_share,0.1722588530930284
-Stage 2,Late opening (> Y25),19,pt_share,0.17254348349371204
-Stage 2,Late opening (> Y25),20,pt_share,0.17295399659326963
-Stage 2,Late opening (> Y25),21,pt_share,0.17329070402146338
-Stage 2,Late opening (> Y25),22,pt_share,0.1736595213934032
-Stage 2,Late opening (> Y25),23,pt_share,0.17510092251119547
-Stage 2,Late opening (> Y25),24,pt_share,0.17885794330937826
-Stage 2,Late opening (> Y25),25,pt_share,0.18064555858766007
-Stage 2,Late opening (> Y25),26,pt_share,0.18115347241598473
-Stage 2,Late opening (> Y25),27,pt_share,0.18144720954416482
-Stage 2,Late opening (> Y25),28,pt_share,0.18179018571094374
-Stage 2,Late opening (> Y25),29,pt_share,0.18224665077247115
-Stage 2,Late opening (> Y25),30,pt_share,0.18250068348897253
-Stage 2,Late opening (> Y25),31,pt_share,0.18367920117949602
-Stage 2,Late opening (> Y25),32,pt_share,0.18450015345145473
-Stage 2,Late opening (> Y25),33,pt_share,0.18485533104655444
-Stage 2,Late opening (> Y25),34,pt_share,0.18522353396980717
-Stage 2,Late opening (> Y25),35,pt_share,0.1858117972819266
-Stage 2,Late opening (> Y25),36,pt_share,0.18614078689413036
-Stage 2,Late opening (> Y25),37,pt_share,0.18647390772141847
-Stage 2,Late opening (> Y25),38,pt_share,0.18681032518506574
-Stage 2,Late opening (> Y25),39,pt_share,0.18718684175456615
-Stage 2,Late opening (> Y25),40,pt_share,0.1875094733315916
+Stage 1,No opening,1,section_combined_daily,5459.825862569622
+Stage 1,No opening,2,section_combined_daily,5464.044567428625
+Stage 1,No opening,3,section_combined_daily,5468.423436129794
+Stage 1,No opening,4,section_combined_daily,5473.007350774758
+Stage 1,No opening,5,section_combined_daily,5477.8626044712955
+Stage 1,No opening,6,section_combined_daily,5483.087174433506
+Stage 1,No opening,7,section_combined_daily,5488.75989159108
+Stage 1,No opening,8,section_combined_daily,5494.99558249991
+Stage 1,No opening,9,section_combined_daily,5501.932510346145
+Stage 1,No opening,10,section_combined_daily,5509.733437986633
+Stage 1,No opening,11,section_combined_daily,5518.915117900324
+Stage 1,No opening,12,section_combined_daily,5530.067926651747
+Stage 1,No opening,13,section_combined_daily,5543.036810871929
+Stage 1,No opening,14,section_combined_daily,5558.067007932665
+Stage 1,No opening,15,section_combined_daily,5575.353231875515
+Stage 1,No opening,16,section_combined_daily,5595.326159823162
+Stage 1,No opening,17,section_combined_daily,5616.173017153236
+Stage 1,No opening,18,section_combined_daily,5635.994361216806
+Stage 1,No opening,19,section_combined_daily,5656.753638041233
+Stage 1,No opening,20,section_combined_daily,5675.287205800776
+Stage 1,No opening,21,section_combined_daily,5696.998976855986
+Stage 1,No opening,22,section_combined_daily,5718.419920406215
+Stage 1,No opening,23,section_combined_daily,5739.055269370216
+Stage 1,No opening,24,section_combined_daily,5758.507476741117
+Stage 1,No opening,25,section_combined_daily,5776.509491653036
+Stage 1,No opening,26,section_combined_daily,5792.9307399681
+Stage 1,No opening,27,section_combined_daily,5807.078024550902
+Stage 1,No opening,28,section_combined_daily,5819.015990038296
+Stage 1,No opening,29,section_combined_daily,5829.811468983866
+Stage 1,No opening,30,section_combined_daily,5839.609086581844
+Stage 1,No opening,31,section_combined_daily,5848.557608824018
+Stage 1,No opening,32,section_combined_daily,5856.798233204719
+Stage 1,No opening,33,section_combined_daily,5864.458041630351
+Stage 1,No opening,34,section_combined_daily,5871.647228158236
+Stage 1,No opening,35,section_combined_daily,5878.4587923190375
+Stage 1,No opening,36,section_combined_daily,5884.969662849711
+Stage 1,No opening,37,section_combined_daily,5891.242522467701
+Stage 1,No opening,38,section_combined_daily,5897.327865561924
+Stage 1,No opening,39,section_combined_daily,5903.2660151944265
+Stage 1,No opening,40,section_combined_daily,5909.088957816655
+Stage 1,No opening,1,pt_share,0.16692723658796382
+Stage 1,No opening,2,pt_share,0.16707060020278036
+Stage 1,No opening,3,pt_share,0.16721073999029015
+Stage 1,No opening,4,pt_share,0.16734675583901654
+Stage 1,No opening,5,pt_share,0.16747751346215617
+Stage 1,No opening,6,pt_share,0.16760159409309278
+Stage 1,No opening,7,pt_share,0.16771742717531923
+Stage 1,No opening,8,pt_share,0.16782762292943904
+Stage 1,No opening,9,pt_share,0.1679350336473184
+Stage 1,No opening,10,pt_share,0.1680328791377366
+Stage 1,No opening,11,pt_share,0.16811911024273377
+Stage 1,No opening,12,pt_share,0.16819148506745707
+Stage 1,No opening,13,pt_share,0.16824769581851967
+Stage 1,No opening,14,pt_share,0.16828558196512997
+Stage 1,No opening,15,pt_share,0.16830343980262763
+Stage 1,No opening,16,pt_share,0.16830041459956196
+Stage 1,No opening,17,pt_share,0.16827692276787432
+Stage 1,No opening,18,pt_share,0.168235006190117
+Stage 1,No opening,19,pt_share,0.1681784902291767
+Stage 1,No opening,20,pt_share,0.16811282987119863
+Stage 1,No opening,21,pt_share,0.16804460259164816
+Stage 1,No opening,22,pt_share,0.16798072547419962
+Stage 1,No opening,23,pt_share,0.16792758344068653
+Stage 1,No opening,24,pt_share,0.16789029330244826
+Stage 1,No opening,25,pt_share,0.16786217275224385
+Stage 1,No opening,26,pt_share,0.16788143244504075
+Stage 1,No opening,27,pt_share,0.16791123052024942
+Stage 1,No opening,28,pt_share,0.16795106184060005
+Stage 1,No opening,29,pt_share,0.1680000208983699
+Stage 1,No opening,30,pt_share,0.16805699544590189
+Stage 1,No opening,31,pt_share,0.16812081659685926
+Stage 1,No opening,32,pt_share,0.1681903603323645
+Stage 1,No opening,33,pt_share,0.16826460649378072
+Stage 1,No opening,34,pt_share,0.1683426657381871
+Stage 1,No opening,35,pt_share,0.16842378503585342
+Stage 1,No opening,36,pt_share,0.16850734038573578
+Stage 1,No opening,37,pt_share,0.16859281936351972
+Stage 1,No opening,38,pt_share,0.1686797964736681
+Stage 1,No opening,39,pt_share,0.16878893539363476
+Stage 1,No opening,40,pt_share,0.1689262405135482
+Stage 1,Medium opening (Y16–Y25),1,section_combined_daily,5459.825862569622
+Stage 1,Medium opening (Y16–Y25),2,section_combined_daily,5472.099937687546
+Stage 1,Medium opening (Y16–Y25),3,section_combined_daily,5485.139466967556
+Stage 1,Medium opening (Y16–Y25),4,section_combined_daily,5498.776219475526
+Stage 1,Medium opening (Y16–Y25),5,section_combined_daily,5513.592075414452
+Stage 1,Medium opening (Y16–Y25),6,section_combined_daily,5531.184781015782
+Stage 1,Medium opening (Y16–Y25),7,section_combined_daily,5551.560260340784
+Stage 1,Medium opening (Y16–Y25),8,section_combined_daily,5571.451631858392
+Stage 1,Medium opening (Y16–Y25),9,section_combined_daily,5595.946719363516
+Stage 1,Medium opening (Y16–Y25),10,section_combined_daily,5622.505531677483
+Stage 1,Medium opening (Y16–Y25),11,section_combined_daily,5660.029399133467
+Stage 1,Medium opening (Y16–Y25),12,section_combined_daily,5696.479102148438
+Stage 1,Medium opening (Y16–Y25),13,section_combined_daily,5738.862312339274
+Stage 1,Medium opening (Y16–Y25),14,section_combined_daily,5788.0951299772505
+Stage 1,Medium opening (Y16–Y25),15,section_combined_daily,5847.447460142026
+Stage 1,Medium opening (Y16–Y25),16,section_combined_daily,5921.449549710553
+Stage 1,Medium opening (Y16–Y25),17,section_combined_daily,6001.724869702294
+Stage 1,Medium opening (Y16–Y25),18,section_combined_daily,6085.545425789833
+Stage 1,Medium opening (Y16–Y25),19,section_combined_daily,6175.2195296533155
+Stage 1,Medium opening (Y16–Y25),20,section_combined_daily,6266.372713481471
+Stage 1,Medium opening (Y16–Y25),21,section_combined_daily,6363.097934388733
+Stage 1,Medium opening (Y16–Y25),22,section_combined_daily,6463.256269303754
+Stage 1,Medium opening (Y16–Y25),23,section_combined_daily,6648.674993701461
+Stage 1,Medium opening (Y16–Y25),24,section_combined_daily,6784.180005259272
+Stage 1,Medium opening (Y16–Y25),25,section_combined_daily,6864.257734687223
+Stage 1,Medium opening (Y16–Y25),26,section_combined_daily,6933.494475073618
+Stage 1,Medium opening (Y16–Y25),27,section_combined_daily,6994.6397724564395
+Stage 1,Medium opening (Y16–Y25),28,section_combined_daily,7049.250029557987
+Stage 1,Medium opening (Y16–Y25),29,section_combined_daily,7095.816532392382
+Stage 1,Medium opening (Y16–Y25),30,section_combined_daily,7142.686777312978
+Stage 1,Medium opening (Y16–Y25),31,section_combined_daily,7206.535343335227
+Stage 1,Medium opening (Y16–Y25),32,section_combined_daily,7234.627185233217
+Stage 1,Medium opening (Y16–Y25),33,section_combined_daily,7259.42930677617
+Stage 1,Medium opening (Y16–Y25),34,section_combined_daily,7283.232343050139
+Stage 1,Medium opening (Y16–Y25),35,section_combined_daily,7304.213117805986
+Stage 1,Medium opening (Y16–Y25),36,section_combined_daily,7323.998008799923
+Stage 1,Medium opening (Y16–Y25),37,section_combined_daily,7347.677398772296
+Stage 1,Medium opening (Y16–Y25),38,section_combined_daily,7370.271815342554
+Stage 1,Medium opening (Y16–Y25),39,section_combined_daily,7392.012003073869
+Stage 1,Medium opening (Y16–Y25),40,section_combined_daily,7413.080620011178
+Stage 1,Medium opening (Y16–Y25),1,pt_share,0.16692723658796382
+Stage 1,Medium opening (Y16–Y25),2,pt_share,0.1673152519224877
+Stage 1,Medium opening (Y16–Y25),3,pt_share,0.16770243334231294
+Stage 1,Medium opening (Y16–Y25),4,pt_share,0.16808854034109227
+Stage 1,Medium opening (Y16–Y25),5,pt_share,0.16847327166145457
+Stage 1,Medium opening (Y16–Y25),6,pt_share,0.1688562524450939
+Stage 1,Medium opening (Y16–Y25),7,pt_share,0.16923702027960563
+Stage 1,Medium opening (Y16–Y25),8,pt_share,0.1696150112180674
+Stage 1,Medium opening (Y16–Y25),9,pt_share,0.16998954780284697
+Stage 1,Medium opening (Y16–Y25),10,pt_share,0.1703598325344084
+Stage 1,Medium opening (Y16–Y25),11,pt_share,0.17073849215672582
+Stage 1,Medium opening (Y16–Y25),12,pt_share,0.17111936781292864
+Stage 1,Medium opening (Y16–Y25),13,pt_share,0.17149988131816804
+Stage 1,Medium opening (Y16–Y25),14,pt_share,0.1718797645819889
+Stage 1,Medium opening (Y16–Y25),15,pt_share,0.17221984573218785
+Stage 1,Medium opening (Y16–Y25),16,pt_share,0.17263091281616721
+Stage 1,Medium opening (Y16–Y25),17,pt_share,0.17301162584185886
+Stage 1,Medium opening (Y16–Y25),18,pt_share,0.17338424348402226
+Stage 1,Medium opening (Y16–Y25),19,pt_share,0.17377593262001612
+Stage 1,Medium opening (Y16–Y25),20,pt_share,0.1740383771581907
+Stage 1,Medium opening (Y16–Y25),21,pt_share,0.17439079211214376
+Stage 1,Medium opening (Y16–Y25),22,pt_share,0.17519010734390983
+Stage 1,Medium opening (Y16–Y25),23,pt_share,0.17633598811526263
+Stage 1,Medium opening (Y16–Y25),24,pt_share,0.17693846588816714
+Stage 1,Medium opening (Y16–Y25),25,pt_share,0.1778033735854491
+Stage 1,Medium opening (Y16–Y25),26,pt_share,0.17813351963040075
+Stage 1,Medium opening (Y16–Y25),27,pt_share,0.17845792884477235
+Stage 1,Medium opening (Y16–Y25),28,pt_share,0.17878393644627674
+Stage 1,Medium opening (Y16–Y25),29,pt_share,0.17919356286337165
+Stage 1,Medium opening (Y16–Y25),30,pt_share,0.17976483241944632
+Stage 1,Medium opening (Y16–Y25),31,pt_share,0.18013003433418107
+Stage 1,Medium opening (Y16–Y25),32,pt_share,0.1805827753598842
+Stage 1,Medium opening (Y16–Y25),33,pt_share,0.18094843722989062
+Stage 1,Medium opening (Y16–Y25),34,pt_share,0.18132307781017998
+Stage 1,Medium opening (Y16–Y25),35,pt_share,0.18170511980211546
+Stage 1,Medium opening (Y16–Y25),36,pt_share,0.18208770049558753
+Stage 1,Medium opening (Y16–Y25),37,pt_share,0.1825196965780725
+Stage 1,Medium opening (Y16–Y25),38,pt_share,0.18296326890972203
+Stage 1,Medium opening (Y16–Y25),39,pt_share,0.1834214331999463
+Stage 1,Medium opening (Y16–Y25),40,pt_share,0.18387161476540223
+Stage 1,Late opening (> Y25),1,section_combined_daily,5459.825862569622
+Stage 1,Late opening (> Y25),2,section_combined_daily,5467.8629293463255
+Stage 1,Late opening (> Y25),3,section_combined_daily,5476.351978826547
+Stage 1,Late opening (> Y25),4,section_combined_daily,5485.4566978613275
+Stage 1,Late opening (> Y25),5,section_combined_daily,5495.346461705574
+Stage 1,Late opening (> Y25),6,section_combined_daily,5506.332207730569
+Stage 1,Late opening (> Y25),7,section_combined_daily,5518.504207202108
+Stage 1,Late opening (> Y25),8,section_combined_daily,5531.142134807054
+Stage 1,Late opening (> Y25),9,section_combined_daily,5545.264610629263
+Stage 1,Late opening (> Y25),10,section_combined_daily,5561.746651429981
+Stage 1,Late opening (> Y25),11,section_combined_daily,5583.769364702223
+Stage 1,Late opening (> Y25),12,section_combined_daily,5609.340189370709
+Stage 1,Late opening (> Y25),13,section_combined_daily,5636.092733209228
+Stage 1,Late opening (> Y25),14,section_combined_daily,5666.466763761173
+Stage 1,Late opening (> Y25),15,section_combined_daily,5702.362039153552
+Stage 1,Late opening (> Y25),16,section_combined_daily,5736.4722154703995
+Stage 1,Late opening (> Y25),17,section_combined_daily,5785.0262432904165
+Stage 1,Late opening (> Y25),18,section_combined_daily,5831.94722623437
+Stage 1,Late opening (> Y25),19,section_combined_daily,5882.149076695272
+Stage 1,Late opening (> Y25),20,section_combined_daily,5935.689953111077
+Stage 1,Late opening (> Y25),21,section_combined_daily,5991.567746314091
+Stage 1,Late opening (> Y25),22,section_combined_daily,6040.87879919644
+Stage 1,Late opening (> Y25),23,section_combined_daily,6092.530634538514
+Stage 1,Late opening (> Y25),24,section_combined_daily,6140.555685461701
+Stage 1,Late opening (> Y25),25,section_combined_daily,6180.9986566358875
+Stage 1,Late opening (> Y25),26,section_combined_daily,6219.806070106572
+Stage 1,Late opening (> Y25),27,section_combined_daily,6264.443753551992
+Stage 1,Late opening (> Y25),28,section_combined_daily,6414.928604639901
+Stage 1,Late opening (> Y25),29,section_combined_daily,6442.396863128116
+Stage 1,Late opening (> Y25),30,section_combined_daily,6467.0878013151
+Stage 1,Late opening (> Y25),31,section_combined_daily,6489.327314047895
+Stage 1,Late opening (> Y25),32,section_combined_daily,6507.532844632912
+Stage 1,Late opening (> Y25),33,section_combined_daily,6521.297729784415
+Stage 1,Late opening (> Y25),34,section_combined_daily,6533.149714122576
+Stage 1,Late opening (> Y25),35,section_combined_daily,6573.107052716955
+Stage 1,Late opening (> Y25),36,section_combined_daily,6585.337240044861
+Stage 1,Late opening (> Y25),37,section_combined_daily,6595.723013702556
+Stage 1,Late opening (> Y25),38,section_combined_daily,6608.894053288337
+Stage 1,Late opening (> Y25),39,section_combined_daily,6621.666896871153
+Stage 1,Late opening (> Y25),40,section_combined_daily,6632.659389148679
+Stage 1,Late opening (> Y25),1,pt_share,0.16692723658796382
+Stage 1,Late opening (> Y25),2,pt_share,0.16719763417188963
+Stage 1,Late opening (> Y25),3,pt_share,0.16746684567971176
+Stage 1,Late opening (> Y25),4,pt_share,0.1677345385613926
+Stage 1,Late opening (> Y25),5,pt_share,0.16800029486659912
+Stage 1,Late opening (> Y25),6,pt_share,0.16826359309018593
+Stage 1,Late opening (> Y25),7,pt_share,0.16852515491504572
+Stage 1,Late opening (> Y25),8,pt_share,0.16879110010182335
+Stage 1,Late opening (> Y25),9,pt_share,0.16905473053885062
+Stage 1,Late opening (> Y25),10,pt_share,0.16930821534377927
+Stage 1,Late opening (> Y25),11,pt_share,0.16955522748597385
+Stage 1,Late opening (> Y25),12,pt_share,0.16979891738009875
+Stage 1,Late opening (> Y25),13,pt_share,0.17003013842356307
+Stage 1,Late opening (> Y25),14,pt_share,0.17024091803367064
+Stage 1,Late opening (> Y25),15,pt_share,0.17043846542539268
+Stage 1,Late opening (> Y25),16,pt_share,0.17062223008032573
+Stage 1,Late opening (> Y25),17,pt_share,0.17079250887554429
+Stage 1,Late opening (> Y25),18,pt_share,0.1709506848485848
+Stage 1,Late opening (> Y25),19,pt_share,0.17106004261897684
+Stage 1,Late opening (> Y25),20,pt_share,0.171208415423043
+Stage 1,Late opening (> Y25),21,pt_share,0.1713132987484616
+Stage 1,Late opening (> Y25),22,pt_share,0.17142029687580218
+Stage 1,Late opening (> Y25),23,pt_share,0.17154277680137128
+Stage 1,Late opening (> Y25),24,pt_share,0.1717042955513064
+Stage 1,Late opening (> Y25),25,pt_share,0.17185845061718374
+Stage 1,Late opening (> Y25),26,pt_share,0.1722536702491827
+Stage 1,Late opening (> Y25),27,pt_share,0.17256209120044827
+Stage 1,Late opening (> Y25),28,pt_share,0.17349436598261164
+Stage 1,Late opening (> Y25),29,pt_share,0.17402114321316275
+Stage 1,Late opening (> Y25),30,pt_share,0.1744341589396679
+Stage 1,Late opening (> Y25),31,pt_share,0.17464170425802283
+Stage 1,Late opening (> Y25),32,pt_share,0.17503552558901123
+Stage 1,Late opening (> Y25),33,pt_share,0.17526469877414902
+Stage 1,Late opening (> Y25),34,pt_share,0.17580970614281932
+Stage 1,Late opening (> Y25),35,pt_share,0.17603957011055693
+Stage 1,Late opening (> Y25),36,pt_share,0.17643073679747856
+Stage 1,Late opening (> Y25),37,pt_share,0.17670714046355515
+Stage 1,Late opening (> Y25),38,pt_share,0.17705039828862695
+Stage 1,Late opening (> Y25),39,pt_share,0.17735210944830157
+Stage 1,Late opening (> Y25),40,pt_share,0.1778217165230448
+Stage 2,No opening,1,congestion_delay_hours,619419.3132962107
+Stage 2,No opening,2,congestion_delay_hours,618684.0123546899
+Stage 2,No opening,3,congestion_delay_hours,617988.1743212343
+Stage 2,No opening,4,congestion_delay_hours,617342.8641409316
+Stage 2,No opening,5,congestion_delay_hours,616746.9628109231
+Stage 2,No opening,6,congestion_delay_hours,616091.3947379143
+Stage 2,No opening,7,congestion_delay_hours,615707.7301747451
+Stage 2,No opening,8,congestion_delay_hours,615352.0593294349
+Stage 2,No opening,9,congestion_delay_hours,615009.7458912843
+Stage 2,No opening,10,congestion_delay_hours,614956.314078528
+Stage 2,No opening,11,congestion_delay_hours,614780.2611247653
+Stage 2,No opening,12,congestion_delay_hours,614721.7803818518
+Stage 2,No opening,13,congestion_delay_hours,615642.4812277274
+Stage 2,No opening,14,congestion_delay_hours,617513.2636140201
+Stage 2,No opening,15,congestion_delay_hours,619007.7688051858
+Stage 2,No opening,16,congestion_delay_hours,621346.0066720336
+Stage 2,No opening,17,congestion_delay_hours,623985.3006009249
+Stage 2,No opening,18,congestion_delay_hours,626832.4132587911
+Stage 2,No opening,19,congestion_delay_hours,630395.4060105064
+Stage 2,No opening,20,congestion_delay_hours,632905.5236340339
+Stage 2,No opening,21,congestion_delay_hours,635067.6053886608
+Stage 2,No opening,22,congestion_delay_hours,637717.0171739339
+Stage 2,No opening,23,congestion_delay_hours,640861.1420159223
+Stage 2,No opening,24,congestion_delay_hours,643995.1396094197
+Stage 2,No opening,25,congestion_delay_hours,645025.417114331
+Stage 2,No opening,26,congestion_delay_hours,646393.9224936168
+Stage 2,No opening,27,congestion_delay_hours,646847.3491900044
+Stage 2,No opening,28,congestion_delay_hours,647817.781205293
+Stage 2,No opening,29,congestion_delay_hours,645932.7594276438
+Stage 2,No opening,30,congestion_delay_hours,646281.6485134404
+Stage 2,No opening,31,congestion_delay_hours,646517.1064726517
+Stage 2,No opening,32,congestion_delay_hours,646659.2018978074
+Stage 2,No opening,33,congestion_delay_hours,646725.4933233995
+Stage 2,No opening,34,congestion_delay_hours,643094.4688929835
+Stage 2,No opening,35,congestion_delay_hours,642432.6372485122
+Stage 2,No opening,36,congestion_delay_hours,641688.7390162245
+Stage 2,No opening,37,congestion_delay_hours,640879.9937791425
+Stage 2,No opening,38,congestion_delay_hours,640020.1533979765
+Stage 2,No opening,39,congestion_delay_hours,639120.1259143628
+Stage 2,No opening,40,congestion_delay_hours,638306.8789746796
+Stage 2,No opening,1,pt_share,0.16692723658796382
+Stage 2,No opening,2,pt_share,0.16730581471546288
+Stage 2,No opening,3,pt_share,0.16768275769207683
+Stage 2,No opening,4,pt_share,0.1680576027306814
+Stage 2,No opening,5,pt_share,0.16842976737180018
+Stage 2,No opening,6,pt_share,0.16879852398755343
+Stage 2,No opening,7,pt_share,0.16916297243284667
+Stage 2,No opening,8,pt_share,0.16952201334302391
+Stage 2,No opening,9,pt_share,0.16987432665449387
+Stage 2,No opening,10,pt_share,0.1702183628802737
+Stage 2,No opening,11,pt_share,0.17055235844891428
+Stage 2,No opening,12,pt_share,0.17087439046634073
+Stage 2,No opening,13,pt_share,0.17116404738019106
+Stage 2,No opening,14,pt_share,0.1714251234807438
+Stage 2,No opening,15,pt_share,0.17166094706093668
+Stage 2,No opening,16,pt_share,0.17187061023536454
+Stage 2,No opening,17,pt_share,0.17205486346831067
+Stage 2,No opening,18,pt_share,0.17221654748387283
+Stage 2,No opening,19,pt_share,0.17236076158924574
+Stage 2,No opening,20,pt_share,0.17249462659634135
+Stage 2,No opening,21,pt_share,0.17262660089836898
+Stage 2,No opening,22,pt_share,0.17276546172469304
+Stage 2,No opening,23,pt_share,0.17291919820905152
+Stage 2,No opening,24,pt_share,0.17296496702329292
+Stage 2,No opening,25,pt_share,0.17297977632714692
+Stage 2,No opening,26,pt_share,0.17305271027796845
+Stage 2,No opening,27,pt_share,0.17318442156861905
+Stage 2,No opening,28,pt_share,0.17337212873876992
+Stage 2,No opening,29,pt_share,0.17361080319233332
+Stage 2,No opening,30,pt_share,0.17550449124391027
+Stage 2,No opening,31,pt_share,0.17584840813336564
+Stage 2,No opening,32,pt_share,0.17620199531689879
+Stage 2,No opening,33,pt_share,0.17699256337908958
+Stage 2,No opening,34,pt_share,0.17741597971949752
+Stage 2,No opening,35,pt_share,0.17786692815192165
+Stage 2,No opening,36,pt_share,0.17833140709591222
+Stage 2,No opening,37,pt_share,0.17872093840255718
+Stage 2,No opening,38,pt_share,0.17910920263610244
+Stage 2,No opening,39,pt_share,0.17950221682770645
+Stage 2,No opening,40,pt_share,0.17991257975627215
+Stage 2,Late opening (> Y25),1,congestion_delay_hours,619419.3132962107
+Stage 2,Late opening (> Y25),2,congestion_delay_hours,619089.4251565499
+Stage 2,Late opening (> Y25),3,congestion_delay_hours,618852.1289216506
+Stage 2,Late opening (> Y25),4,congestion_delay_hours,618707.1325298956
+Stage 2,Late opening (> Y25),5,congestion_delay_hours,618795.4012117623
+Stage 2,Late opening (> Y25),6,congestion_delay_hours,619162.908463573
+Stage 2,Late opening (> Y25),7,congestion_delay_hours,619589.9608079244
+Stage 2,Late opening (> Y25),8,congestion_delay_hours,620412.3744673934
+Stage 2,Late opening (> Y25),9,congestion_delay_hours,621790.7271128604
+Stage 2,Late opening (> Y25),10,congestion_delay_hours,623514.8543924454
+Stage 2,Late opening (> Y25),11,congestion_delay_hours,625989.4103952205
+Stage 2,Late opening (> Y25),12,congestion_delay_hours,629203.2899282827
+Stage 2,Late opening (> Y25),13,congestion_delay_hours,632848.5785330886
+Stage 2,Late opening (> Y25),14,congestion_delay_hours,637440.2410597408
+Stage 2,Late opening (> Y25),15,congestion_delay_hours,642895.4076939713
+Stage 2,Late opening (> Y25),16,congestion_delay_hours,649022.804222578
+Stage 2,Late opening (> Y25),17,congestion_delay_hours,656273.5172621635
+Stage 2,Late opening (> Y25),18,congestion_delay_hours,666437.0115673837
+Stage 2,Late opening (> Y25),19,congestion_delay_hours,677159.2799641284
+Stage 2,Late opening (> Y25),20,congestion_delay_hours,687631.5549716572
+Stage 2,Late opening (> Y25),21,congestion_delay_hours,697928.9989230352
+Stage 2,Late opening (> Y25),22,congestion_delay_hours,707665.6326847253
+Stage 2,Late opening (> Y25),23,congestion_delay_hours,716097.5154726828
+Stage 2,Late opening (> Y25),24,congestion_delay_hours,721203.4511319622
+Stage 2,Late opening (> Y25),25,congestion_delay_hours,728480.1516307567
+Stage 2,Late opening (> Y25),26,congestion_delay_hours,732436.9928127746
+Stage 2,Late opening (> Y25),27,congestion_delay_hours,737788.853799912
+Stage 2,Late opening (> Y25),28,congestion_delay_hours,742322.0882027724
+Stage 2,Late opening (> Y25),29,congestion_delay_hours,746132.6412900895
+Stage 2,Late opening (> Y25),30,congestion_delay_hours,749186.2769963178
+Stage 2,Late opening (> Y25),31,congestion_delay_hours,751594.272629135
+Stage 2,Late opening (> Y25),32,congestion_delay_hours,753463.2040046796
+Stage 2,Late opening (> Y25),33,congestion_delay_hours,752278.6880788825
+Stage 2,Late opening (> Y25),34,congestion_delay_hours,753319.2902283104
+Stage 2,Late opening (> Y25),35,congestion_delay_hours,754075.4929348106
+Stage 2,Late opening (> Y25),36,congestion_delay_hours,754605.435459459
+Stage 2,Late opening (> Y25),37,congestion_delay_hours,754956.5051954557
+Stage 2,Late opening (> Y25),38,congestion_delay_hours,755166.8641071449
+Stage 2,Late opening (> Y25),39,congestion_delay_hours,755030.0927830682
+Stage 2,Late opening (> Y25),40,congestion_delay_hours,754556.9991075225
+Stage 2,Late opening (> Y25),1,pt_share,0.16692723658796382
+Stage 2,Late opening (> Y25),2,pt_share,0.16725562685768494
+Stage 2,Late opening (> Y25),3,pt_share,0.16758320561887832
+Stage 2,Late opening (> Y25),4,pt_share,0.16790974602209074
+Stage 2,Late opening (> Y25),5,pt_share,0.16823242753682388
+Stage 2,Late opening (> Y25),6,pt_share,0.1685511453656408
+Stage 2,Late opening (> Y25),7,pt_share,0.16887612205044356
+Stage 2,Late opening (> Y25),8,pt_share,0.16919869827110515
+Stage 2,Late opening (> Y25),9,pt_share,0.16951416654451312
+Stage 2,Late opening (> Y25),10,pt_share,0.16984638300307506
+Stage 2,Late opening (> Y25),11,pt_share,0.17017913423884592
+Stage 2,Late opening (> Y25),12,pt_share,0.1704893626725048
+Stage 2,Late opening (> Y25),13,pt_share,0.17078781890302527
+Stage 2,Late opening (> Y25),14,pt_share,0.1710954458303464
+Stage 2,Late opening (> Y25),15,pt_share,0.17137867904173812
+Stage 2,Late opening (> Y25),16,pt_share,0.17167813354956254
+Stage 2,Late opening (> Y25),17,pt_share,0.1720511343120821
+Stage 2,Late opening (> Y25),18,pt_share,0.17237400748483106
+Stage 2,Late opening (> Y25),19,pt_share,0.17266311515033633
+Stage 2,Late opening (> Y25),20,pt_share,0.17297885369737537
+Stage 2,Late opening (> Y25),21,pt_share,0.17332052315365679
+Stage 2,Late opening (> Y25),22,pt_share,0.17365123810868327
+Stage 2,Late opening (> Y25),23,pt_share,0.17405124201024724
+Stage 2,Late opening (> Y25),24,pt_share,0.1753251863051473
+Stage 2,Late opening (> Y25),25,pt_share,0.1759025058728138
+Stage 2,Late opening (> Y25),26,pt_share,0.17649018688571474
+Stage 2,Late opening (> Y25),27,pt_share,0.17707781546454268
+Stage 2,Late opening (> Y25),28,pt_share,0.17732526366654686
+Stage 2,Late opening (> Y25),29,pt_share,0.17760134285496632
+Stage 2,Late opening (> Y25),30,pt_share,0.17790284111706725
+Stage 2,Late opening (> Y25),31,pt_share,0.17848216197017502
+Stage 2,Late opening (> Y25),32,pt_share,0.1788897193638356
+Stage 2,Late opening (> Y25),33,pt_share,0.17928081979360022
+Stage 2,Late opening (> Y25),34,pt_share,0.1796490209190592
+Stage 2,Late opening (> Y25),35,pt_share,0.18002683118211402
+Stage 2,Late opening (> Y25),36,pt_share,0.1804124104068104
+Stage 2,Late opening (> Y25),37,pt_share,0.18077942911498623
+Stage 2,Late opening (> Y25),38,pt_share,0.18114909559614897
+Stage 2,Late opening (> Y25),39,pt_share,0.18152295339287833
+Stage 2,Late opening (> Y25),40,pt_share,0.18190013287451412

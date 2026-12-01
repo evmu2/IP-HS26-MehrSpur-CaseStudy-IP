@@ -1,121 +1,121 @@
 ﻿scenario,monitoring_indicator,monitoring_value,configuration,outcome,outcome_value
-1,section_combined_daily,5717.3529041305455,Baseline,pt_share,17.186762843751545
-2,section_combined_daily,5952.606402411147,Baseline,pt_share,17.504611469494634
-3,section_combined_daily,6040.834804891552,Baseline,pt_share,17.725216171980463
-4,section_combined_daily,5628.292974655125,Baseline,pt_share,17.002163642296082
-5,section_combined_daily,5632.579674014216,Baseline,pt_share,16.689325492589933
-6,section_combined_daily,5711.799746973134,Baseline,pt_share,17.018757319824463
-7,section_combined_daily,5710.34308051593,Baseline,pt_share,16.93075371472933
-8,section_combined_daily,5818.12626005967,Baseline,pt_share,17.29664595664372
-9,section_combined_daily,5778.546909426541,Baseline,pt_share,17.00737165230606
-10,section_combined_daily,5856.144307696743,Baseline,pt_share,17.432036129776936
-11,section_combined_daily,5809.287555062134,Baseline,pt_share,17.449319133583884
-12,section_combined_daily,5957.696550086746,Baseline,pt_share,17.786721785848936
-13,section_combined_daily,5690.785734402702,Baseline,pt_share,16.855244360081024
-14,section_combined_daily,6037.776188201191,Baseline,pt_share,17.203043687644552
-15,section_combined_daily,5896.812156574014,Baseline,pt_share,17.29776019781484
-16,section_combined_daily,5801.309920918907,Baseline,pt_share,17.260269240657397
-17,section_combined_daily,5831.373567676374,Baseline,pt_share,17.80129907640846
-18,section_combined_daily,5691.966315076652,Baseline,pt_share,17.44902528552567
-19,section_combined_daily,6024.541731252981,Baseline,pt_share,17.830488744341206
-20,section_combined_daily,5621.013181650991,Baseline,pt_share,17.36409514572973
-21,section_combined_daily,5947.22051749551,Baseline,pt_share,17.964592282231933
-22,section_combined_daily,5803.430468542938,Baseline,pt_share,16.996455675093046
-23,section_combined_daily,5883.164043525313,Baseline,pt_share,17.518285724195806
-24,section_combined_daily,5850.590600528426,Baseline,pt_share,17.622855279943806
-25,section_combined_daily,5758.6953153287795,Baseline,pt_share,17.476419489724655
-26,section_combined_daily,5637.014033527055,Baseline,pt_share,16.932547838772287
-27,section_combined_daily,5601.225211208209,Baseline,pt_share,17.04011271701222
-28,section_combined_daily,5602.4569754853665,Baseline,pt_share,16.905039010681435
-29,section_combined_daily,5936.173139949827,Baseline,pt_share,17.286966504339695
-30,section_combined_daily,5520.151911986585,Baseline,pt_share,16.76281627346302
-31,section_combined_daily,5764.592482630644,Baseline,pt_share,17.114547953463163
-32,section_combined_daily,5905.661938510703,Baseline,pt_share,17.72223588090207
-33,section_combined_daily,5869.062680400705,Baseline,pt_share,17.336504940688144
-34,section_combined_daily,5747.556140699521,Baseline,pt_share,17.696168613137505
-35,section_combined_daily,5768.117540902484,Baseline,pt_share,17.25829791946785
-36,section_combined_daily,5896.018369604601,Baseline,pt_share,17.22251738441462
-37,section_combined_daily,5596.613491148714,Baseline,pt_share,16.62774285167698
-38,section_combined_daily,5743.614044352326,Baseline,pt_share,17.120439225051367
-39,section_combined_daily,5711.762313257492,Baseline,pt_share,17.281861989382527
-40,section_combined_daily,5706.508344476371,Baseline,pt_share,17.22918897728243
-1,section_combined_daily,5717.3529041305455,Stage 1,pt_share,17.814586013554838
-2,section_combined_daily,5952.606402411147,Stage 1,pt_share,18.149483683663473
-3,section_combined_daily,6040.834804891552,Stage 1,pt_share,18.37946762158851
-4,section_combined_daily,5628.292974655125,Stage 1,pt_share,17.621201370994324
-5,section_combined_daily,5632.579674014216,Stage 1,pt_share,17.308126179039984
-6,section_combined_daily,5711.799746973134,Stage 1,pt_share,17.645899760274467
-7,section_combined_daily,5710.34308051593,Stage 1,pt_share,17.55640450685699
-8,section_combined_daily,5818.12626005967,Stage 1,pt_share,17.932364134703686
-9,section_combined_daily,5778.546909426541,Stage 1,pt_share,17.640313686190368
-10,section_combined_daily,5856.144307696743,Stage 1,pt_share,18.072089905913547
-11,section_combined_daily,5809.287555062134,Stage 1,pt_share,18.08463861844338
-12,section_combined_daily,5957.696550086746,Stage 1,pt_share,18.43563980331674
-13,section_combined_daily,5690.785734402702,Stage 1,pt_share,17.47982596582209
-14,section_combined_daily,6037.776188201191,Stage 1,pt_share,17.854041868855177
-15,section_combined_daily,5896.812156574014,Stage 1,pt_share,17.938713084410843
-16,section_combined_daily,5801.309920918907,Stage 1,pt_share,17.894920884174635
-17,section_combined_daily,5831.373567676374,Stage 1,pt_share,18.440367147277602
-18,section_combined_daily,5691.966315076652,Stage 1,pt_share,18.075146377329943
-19,section_combined_daily,6024.541731252981,Stage 1,pt_share,18.4821657658614
-20,section_combined_daily,5621.013181650991,Stage 1,pt_share,17.983820982907698
-21,section_combined_daily,5947.22051749551,Stage 1,pt_share,18.611445502900008
-22,section_combined_daily,5803.430468542938,Stage 1,pt_share,17.632344514121268
-23,section_combined_daily,5883.164043525313,Stage 1,pt_share,18.160221551857124
-24,section_combined_daily,5850.590600528426,Stage 1,pt_share,18.261418272825782
-25,section_combined_daily,5758.6953153287795,Stage 1,pt_share,18.10663825284871
-26,section_combined_daily,5637.014033527055,Stage 1,pt_share,17.55153979959572
-27,section_combined_daily,5601.225211208209,Stage 1,pt_share,17.656315310125127
-28,section_combined_daily,5602.4569754853665,Stage 1,pt_share,17.522172022295305
-29,section_combined_daily,5936.173139949827,Stage 1,pt_share,17.932181331148563
-30,section_combined_daily,5520.151911986585,Stage 1,pt_share,17.372062672633128
-31,section_combined_daily,5764.592482630644,Stage 1,pt_share,17.746059703616467
-32,section_combined_daily,5905.661938510703,Stage 1,pt_share,18.36443960051044
-33,section_combined_daily,5869.062680400705,Stage 1,pt_share,17.975887487165437
-34,section_combined_daily,5747.556140699521,Stage 1,pt_share,18.327080551624487
-35,section_combined_daily,5768.117540902484,Stage 1,pt_share,17.89108299328203
-36,section_combined_daily,5896.018369604601,Stage 1,pt_share,17.862746481191433
-37,section_combined_daily,5596.613491148714,Stage 1,pt_share,17.24101657542281
-38,section_combined_daily,5743.614044352326,Stage 1,pt_share,17.74882079888279
-39,section_combined_daily,5711.762313257492,Stage 1,pt_share,17.909302212199673
-40,section_combined_daily,5706.508344476371,Stage 1,pt_share,17.85529221525793
-1,section_combined_daily,5717.3529041305455,Stage 2,pt_share,17.461800602419448
-2,section_combined_daily,5952.606402411147,Stage 2,pt_share,17.78252323309445
-3,section_combined_daily,6040.834804891552,Stage 2,pt_share,18.00767486752512
-4,section_combined_daily,5628.292974655125,Stage 2,pt_share,17.27458617490625
-5,section_combined_daily,5632.579674014216,Stage 2,pt_share,16.96144878535072
-6,section_combined_daily,5711.799746973134,Stage 2,pt_share,17.293557658840236
-7,section_combined_daily,5710.34308051593,Stage 2,pt_share,17.20458742398332
-8,section_combined_daily,5818.12626005967,Stage 2,pt_share,17.573552362341637
-9,section_combined_daily,5778.546909426541,Stage 2,pt_share,17.283852967938596
-10,section_combined_daily,5856.144307696743,Stage 2,pt_share,17.710513224131738
-11,section_combined_daily,5809.287555062134,Stage 2,pt_share,17.726131542405017
-12,section_combined_daily,5957.696550086746,Stage 2,pt_share,18.06816933625607
-13,section_combined_daily,5690.785734402702,Stage 2,pt_share,17.129117049142693
-14,section_combined_daily,6037.776188201191,Stage 2,pt_share,17.483455971825354
-15,section_combined_daily,5896.812156574014,Stage 2,pt_share,17.57541777239585
-16,section_combined_daily,5801.309920918907,Stage 2,pt_share,17.5370325767809
-17,section_combined_daily,5831.373567676374,Stage 2,pt_share,18.079886250318964
-18,section_combined_daily,5691.966315076652,Stage 2,pt_share,17.723702141210165
-19,section_combined_daily,6024.541731252981,Stage 2,pt_share,18.110883044785965
-20,section_combined_daily,5621.013181650991,Stage 2,pt_share,17.637174656430435
-21,section_combined_daily,5947.22051749551,Stage 2,pt_share,18.244160920316734
-22,section_combined_daily,5803.430468542938,Stage 2,pt_share,17.27408955090539
-23,section_combined_daily,5883.164043525313,Stage 2,pt_share,17.79732727646544
-24,section_combined_daily,5850.590600528426,Stage 2,pt_share,17.90026571114935
-25,section_combined_daily,5758.6953153287795,Stage 2,pt_share,17.751397544096978
-26,section_combined_daily,5637.014033527055,Stage 2,pt_share,17.20463404554848
-27,section_combined_daily,5601.225211208209,Stage 2,pt_share,17.31156406197775
-28,section_combined_daily,5602.4569754853665,Stage 2,pt_share,17.17719227447875
-29,section_combined_daily,5936.173139949827,Stage 2,pt_share,17.56658491301208
-30,section_combined_daily,5520.151911986585,Stage 2,pt_share,17.032961437422838
-31,section_combined_daily,5764.592482630644,Stage 2,pt_share,17.390475344212682
-32,section_combined_daily,5905.661938510703,Stage 2,pt_share,18.00028763851539
-33,section_combined_daily,5869.062680400705,Stage 2,pt_share,17.614041685404995
-34,section_combined_daily,5747.556140699521,Stage 2,pt_share,17.97207597163082
-35,section_combined_daily,5768.117540902484,Stage 2,pt_share,17.534956104628527
-36,section_combined_daily,5896.018369604601,Stage 2,pt_share,17.499304545474953
-37,section_combined_daily,5596.613491148714,Stage 2,pt_share,16.89755932508727
-38,section_combined_daily,5743.614044352326,Stage 2,pt_share,17.394758166849396
-39,section_combined_daily,5711.762313257492,Stage 2,pt_share,17.55682075731433
-40,section_combined_daily,5706.508344476371,Stage 2,pt_share,17.503412085373448
+1,section_combined_daily,5724.4875966494055,Baseline,pt_share,17.202756871422174
+2,section_combined_daily,5958.213937758878,Baseline,pt_share,17.510259683319795
+3,section_combined_daily,6046.295280443443,Baseline,pt_share,17.7291487412461
+4,section_combined_daily,5635.631091600831,Baseline,pt_share,17.01999871256131
+5,section_combined_daily,5639.265135421567,Baseline,pt_share,16.703828914933887
+6,section_combined_daily,5718.809960401326,Baseline,pt_share,17.034194163485434
+7,section_combined_daily,5716.8648114844955,Baseline,pt_share,16.943644085934547
+8,section_combined_daily,5824.378584082254,Baseline,pt_share,17.30711810080823
+9,section_combined_daily,5784.838352189896,Baseline,pt_share,17.018604166664684
+10,section_combined_daily,5862.799245259524,Baseline,pt_share,17.443814360473024
+11,section_combined_daily,5815.977849437474,Baseline,pt_share,17.461838191629493
+12,section_combined_daily,5963.920200401778,Baseline,pt_share,17.79525914918836
+13,section_combined_daily,5697.275297786896,Baseline,pt_share,16.868290492663274
+14,section_combined_daily,6042.188715355328,Baseline,pt_share,17.203861039638742
+15,section_combined_daily,5902.464639775717,Baseline,pt_share,17.304660060851003
+16,section_combined_daily,5807.730644947775,Baseline,pt_share,17.271739042693586
+17,section_combined_daily,5838.7441656417695,Baseline,pt_share,17.81715469651067
+18,section_combined_daily,5699.502123360469,Baseline,pt_share,17.467138205601806
+19,section_combined_daily,6030.152321028692,Baseline,pt_share,17.835053107915375
+20,section_combined_daily,5629.257662723146,Baseline,pt_share,17.387395265378302
+21,section_combined_daily,5953.823439424603,Baseline,pt_share,17.97446202363775
+22,section_combined_daily,5809.78469897715,Baseline,pt_share,17.00758597714714
+23,section_combined_daily,5889.349384510757,Baseline,pt_share,17.527700628185823
+24,section_combined_daily,5857.31377092022,Baseline,pt_share,17.634856633114428
+25,section_combined_daily,5765.822737260308,Baseline,pt_share,17.49146606284244
+26,section_combined_daily,5644.167155739692,Baseline,pt_share,16.949259689932035
+27,section_combined_daily,5608.5092482671125,Baseline,pt_share,17.0575450141528
+28,section_combined_daily,5610.063256445829,Baseline,pt_share,16.92487628641125
+29,section_combined_daily,5941.65758334957,Baseline,pt_share,17.29271889275823
+30,section_combined_daily,5528.175638790605,Baseline,pt_share,16.785929267609344
+31,section_combined_daily,5771.071179798561,Baseline,pt_share,17.12675209404508
+32,section_combined_daily,5911.72176432265,Baseline,pt_share,17.73050899430666
+33,section_combined_daily,5875.075120653705,Baseline,pt_share,17.345211198607807
+34,section_combined_daily,5755.575414988739,Baseline,pt_share,17.716612021007506
+35,section_combined_daily,5774.910838263846,Baseline,pt_share,17.27204072309736
+36,section_combined_daily,5901.692275626785,Baseline,pt_share,17.22924393006384
+37,section_combined_daily,5603.270956298027,Baseline,pt_share,16.64206528651872
+38,section_combined_daily,5750.39450233862,Baseline,pt_share,17.134091604557902
+39,section_combined_daily,5719.174663239341,Baseline,pt_share,17.29940330163662
+40,section_combined_daily,5713.893354289381,Baseline,pt_share,17.246529057561915
+1,section_combined_daily,5724.4875966494055,Stage 1,pt_share,17.406896952144372
+2,section_combined_daily,5958.213937758878,Stage 1,pt_share,17.722479883010024
+3,section_combined_daily,6046.295280443443,Stage 1,pt_share,17.94599354671987
+4,section_combined_daily,5635.631091600831,Stage 1,pt_share,17.22027394958223
+5,section_combined_daily,5639.265135421567,Stage 1,pt_share,16.904822700630554
+6,section_combined_daily,5718.809960401326,Stage 1,pt_share,17.237890774125457
+7,section_combined_daily,5716.8648114844955,Stage 1,pt_share,17.14752223335386
+8,section_combined_daily,5824.378584082254,Stage 1,pt_share,17.515808995307207
+9,section_combined_daily,5784.838352189896,Stage 1,pt_share,17.225944961337255
+10,section_combined_daily,5862.799245259524,Stage 1,pt_share,17.65329479393123
+11,section_combined_daily,5815.977849437474,Stage 1,pt_share,17.669654142579407
+12,section_combined_daily,5963.920200401778,Stage 1,pt_share,18.00947180430542
+13,section_combined_daily,5697.275297786896,Stage 1,pt_share,17.072213232767073
+14,section_combined_daily,6042.188715355328,Stage 1,pt_share,17.42044921211001
+15,section_combined_daily,5902.464639775717,Stage 1,pt_share,17.51573745061548
+16,section_combined_daily,5807.730644947775,Stage 1,pt_share,17.479737729281386
+17,section_combined_daily,5838.7441656417695,Stage 1,pt_share,18.025994643946195
+18,section_combined_daily,5699.502123360469,Stage 1,pt_share,17.6706846593192
+19,section_combined_daily,6030.152321028692,Stage 1,pt_share,18.05026604933886
+20,section_combined_daily,5629.257662723146,Stage 1,pt_share,17.587066197855545
+21,section_combined_daily,5953.823439424603,Stage 1,pt_share,18.18664586387387
+22,section_combined_daily,5809.78469897715,Stage 1,pt_share,17.21571188283584
+23,section_combined_daily,5889.349384510757,Stage 1,pt_share,17.739148487432224
+24,section_combined_daily,5857.31377092022,Stage 1,pt_share,17.84365219210168
+25,section_combined_daily,5765.822737260308,Stage 1,pt_share,17.696231906507183
+26,section_combined_daily,5644.167155739692,Stage 1,pt_share,17.14939302285121
+27,section_combined_daily,5608.5092482671125,Stage 1,pt_share,17.25706339053255
+28,section_combined_daily,5610.063256445829,Stage 1,pt_share,17.12381379363351
+29,section_combined_daily,5941.65758334957,Stage 1,pt_share,17.505871603841836
+30,section_combined_daily,5528.175638790605,Stage 1,pt_share,16.98101416367005
+31,section_combined_daily,5771.071179798561,Stage 1,pt_share,17.333391708968534
+32,section_combined_daily,5911.72176432265,Stage 1,pt_share,17.94183320435099
+33,section_combined_daily,5875.075120653705,Stage 1,pt_share,17.555267637781647
+34,section_combined_daily,5755.575414988739,Stage 1,pt_share,17.920707323178647
+35,section_combined_daily,5774.910838263846,Stage 1,pt_share,17.47897670622282
+36,section_combined_daily,5901.692275626785,Stage 1,pt_share,17.439460960205345
+37,section_combined_daily,5603.270956298027,Stage 1,pt_share,16.840241201429333
+38,section_combined_daily,5750.39450233862,Stage 1,pt_share,17.338250920174385
+39,section_combined_daily,5719.174663239341,Stage 1,pt_share,17.50297039071342
+40,section_combined_daily,5713.893354289381,Stage 1,pt_share,17.449181887859055
+1,section_combined_daily,5724.4875966494055,Stage 2,pt_share,17.281973628125105
+2,section_combined_daily,5958.213937758878,Stage 2,pt_share,17.590188402519843
+3,section_combined_daily,6046.295280443443,Stage 2,pt_share,17.81105214052245
+4,section_combined_daily,5635.631091600831,Stage 2,pt_share,17.098439308950883
+5,section_combined_daily,5639.265135421567,Stage 2,pt_share,16.782611462732156
+6,section_combined_daily,5718.809960401326,Stage 2,pt_share,17.11337728361212
+7,section_combined_daily,5716.8648114844955,Stage 2,pt_share,17.022823461913937
+8,section_combined_daily,5824.378584082254,Stage 2,pt_share,17.38728374379795
+9,section_combined_daily,5784.838352189896,Stage 2,pt_share,17.098772745256277
+10,section_combined_daily,5862.799245259524,Stage 2,pt_share,17.524071527012726
+11,section_combined_daily,5815.977849437474,Stage 2,pt_share,17.541630192713736
+12,section_combined_daily,5963.920200401778,Stage 2,pt_share,17.87671676772689
+13,section_combined_daily,5697.275297786896,Stage 2,pt_share,16.94770135927444
+14,section_combined_daily,6042.188715355328,Stage 2,pt_share,17.28568399922004
+15,section_combined_daily,5902.464639775717,Stage 2,pt_share,17.38503536555712
+16,section_combined_daily,5807.730644947775,Stage 2,pt_share,17.351806851135066
+17,section_combined_daily,5838.7441656417695,Stage 2,pt_share,17.897178961655325
+18,section_combined_daily,5699.502123360469,Stage 2,pt_share,17.54611844657384
+19,section_combined_daily,6030.152321028692,Stage 2,pt_share,17.915697758009884
+20,section_combined_daily,5629.257662723146,Stage 2,pt_share,17.46553590930227
+21,section_combined_daily,5953.823439424603,Stage 2,pt_share,18.05451142869448
+22,section_combined_daily,5809.78469897715,Stage 2,pt_share,17.088022390839836
+23,section_combined_daily,5889.349384510757,Stage 2,pt_share,17.608524731740857
+24,section_combined_daily,5857.31377092022,Stage 2,pt_share,17.71454638846796
+25,section_combined_daily,5765.822737260308,Stage 2,pt_share,17.5703220946162
+26,section_combined_daily,5644.167155739692,Stage 2,pt_share,17.027597786863574
+27,section_combined_daily,5608.5092482671125,Stage 2,pt_share,17.135820198433645
+28,section_combined_daily,5610.063256445829,Stage 2,pt_share,17.00309732338813
+29,section_combined_daily,5941.65758334957,Stage 2,pt_share,17.37397198734746
+30,section_combined_daily,5528.175638790605,Stage 2,pt_share,16.86341823764418
+31,section_combined_daily,5771.071179798561,Stage 2,pt_share,17.206622326408674
+32,section_combined_daily,5911.72176432265,Stage 2,pt_share,17.810650335902608
+33,section_combined_daily,5875.075120653705,Stage 2,pt_share,17.425439597359233
+34,section_combined_daily,5755.575414988739,Stage 2,pt_share,17.79536921414142
+35,section_combined_daily,5774.910838263846,Stage 2,pt_share,17.351997192649367
+36,section_combined_daily,5901.692275626785,Stage 2,pt_share,17.30904295189298
+37,section_combined_daily,5603.270956298027,Stage 2,pt_share,16.720032524836867
+38,section_combined_daily,5750.39450233862,Stage 2,pt_share,17.212974775967396
+39,section_combined_daily,5719.174663239341,Stage 2,pt_share,17.378403796890684
+40,section_combined_daily,5713.893354289381,Stage 2,pt_share,17.325193815998286

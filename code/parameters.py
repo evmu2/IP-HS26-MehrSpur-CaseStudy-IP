@@ -97,7 +97,7 @@ NOMINAL_PARAMS = {
     # -------------------------------------------------------------------------
     "C_TT_CAR": 23.30,  # Car travel-time value, including peak congestion delay (CHF/person-hour).
     "C_TT_PT": 14.40,  # PT in-vehicle time value (CHF/person-hour).
-    "C_TT_PT_WAITING": 21.60,  # Initial and transfer waiting-time value (CHF/person-hour).
+    "C_TT_PT_WAITING": 14.40,  # Initial and transfer waiting-time value (CHF/person-hour).
     "C_TT_PT_ACCESS": 21.60,  # PT access and egress walking/cycling time value (CHF/person-hour).
     "C_TT_PT_TRANSFER": 21.60,  # Physical transfer-walking time value (CHF/person-hour); excludes waiting.
     # Active-mode time is valued per person-hour, like PT/car passenger time.

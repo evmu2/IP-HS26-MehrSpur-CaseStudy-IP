@@ -1,7 +1,7 @@
 ﻿,minimum,maximum,favourable_direction,bottom_value,top_value
 pct_acceptable_years,47.5,100.0,higher,47.5,100.0
-delta_final_pt_share_pp,0.0,0.8332200249864141,higher,0.0,0.8332200249864141
-delta_final_pt_journey_time_min,-1.009321315546984,0.0,lower,0.0,-1.009321315546984
-delta_cumulative_road_delay_hours,-1095039.2058697566,0.0,lower,0.0,-1095039.2058697566
-delta_cumulative_operating_co2_tonnes,-12852.019559798995,0.0,lower,0.0,-12852.019559798995
+delta_final_pt_share_pp,0.0,0.2798823614495266,higher,0.0,0.2798823614495266
+delta_final_pt_journey_time_min,-0.2967130946425911,0.0,lower,0.0,-0.2967130946425911
+delta_cumulative_road_delay_hours,-388112.17304755375,0.0,lower,0.0,-388112.17304755375
+delta_cumulative_operating_co2_tonnes,-4287.692823709454,0.0,lower,0.0,-4287.692823709454
 total_cost,0.0,56357643.243244566,lower,56357643.243244566,0.0

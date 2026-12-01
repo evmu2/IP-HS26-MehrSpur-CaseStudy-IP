@@ -183,16 +183,24 @@ PACKAGES = {
             "name": "Bus Küsnacht–Maur",
             "area_pairs": [
                 {
-                    "origin": {"municipality_name": "Küsnacht (ZH)"},
-                    "destination": {"municipality_name": "Maur"},
-                },
-                {
-                    "origin": {"municipality_name": "Maur"},
-                    "destination": {"municipality_name": "Zürich"},
-                },
-                {
-                    "origin": {"municipality_name": "Küsnacht (ZH)"},
-                    "destination": {"municipality_name": "Zürich"},
+                        "origin": {"municipality_name": "Küsnacht (ZH)"},
+                        "destination": {"municipality_name": "Maur"},
+                    },
+                    {
+                        # Onward trips to Zürich only from zones served by the Forch–Glattal bus line
+                        # (Forch hub zone + Maur zones with or within walking distance of a stop; GTFS 2026)
+                        "origin": {
+                            "grid_id": [
+                                "15401012",
+                                "19501001",
+                                "19501002",
+                                "19501003",
+                                "19501004",
+                                "19501005",
+                                "19501006",
+                            ]
+                        },
+                        "destination": {"municipality_name": "Zürich"},
                 },
             ],
             "both_directions": True,
@@ -244,21 +252,29 @@ PACKAGES = {
 
         # Railway improvements: the same section and service OD scope as above.
         "railway_expansions": [
-            {
-            "name": "Bus Küsnacht–Maur",
-            "area_pairs": [
-                {
-                    "origin": {"municipality_name": "Küsnacht (ZH)"},
-                    "destination": {"municipality_name": "Maur"},
-                },
-                {
-                    "origin": {"municipality_name": "Maur"},
-                    "destination": {"municipality_name": "Zürich"},
-                },
-                {
-                    "origin": {"municipality_name": "Küsnacht (ZH)"},
-                    "destination": {"municipality_name": "Zürich"},
-                },
+        {
+             "name": "Bus Küsnacht–Maur",
+             "area_pairs": [
+                 {
+                         "origin": {"municipality_name": "Küsnacht (ZH)"},
+                         "destination": {"municipality_name": "Maur"},
+                     },
+                     {
+                         # Onward trips to Zürich only from zones served by the Forch–Glattal bus line
+                         # (Forch hub zone + Maur zones with or within walking distance of a stop; GTFS 2026)
+                         "origin": {
+                             "grid_id": [
+                                 "15401012",
+                                 "19501001",
+                                 "19501002",
+                                 "19501003",
+                                 "19501004",
+                                 "19501005",
+                                 "19501006",
+                             ]
+                         },
+                         "destination": {"municipality_name": "Zürich"},
+                 },
             ],
             "both_directions": True,
             "effects": {

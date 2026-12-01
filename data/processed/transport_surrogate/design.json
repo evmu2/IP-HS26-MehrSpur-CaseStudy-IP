@@ -11,7 +11,7 @@
     },
     "points_added": 0,
     "final_holdout_metrics": {
-      "weighted_rmse_min": 0.03664792769668998
+      "weighted_rmse_min": 0.02653941964517684
     },
     "target_reached": true
   },
@@ -1460,7 +1460,7 @@
   ],
   "cache_contract": {
     "format_version": 3,
-    "model_fingerprint": "d374ef82dcac693cefd0",
+    "model_fingerprint": "d044a5ab8bc24db5cc23",
     "reference_equations": "9d246065b8647b3cd51a",
     "solver_settings": {
       "stopping_rule": "road_relative_gap",
@@ -1676,15 +1676,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Maur"
-                },
-                "destination": {
-                  "municipality_name": "Z\u00fcrich"
-                }
-              },
-              {
-                "origin": {
-                  "municipality_name": "K\u00fcsnacht (ZH)"
+                  "grid_id": [
+                    "15401012",
+                    "19501001",
+                    "19501002",
+                    "19501003",
+                    "19501004",
+                    "19501005",
+                    "19501006"
+                  ]
                 },
                 "destination": {
                   "municipality_name": "Z\u00fcrich"
@@ -1800,15 +1800,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Maur"
-                },
-                "destination": {
-                  "municipality_name": "Z\u00fcrich"
-                }
-              },
-              {
-                "origin": {
-                  "municipality_name": "K\u00fcsnacht (ZH)"
+                  "grid_id": [
+                    "15401012",
+                    "19501001",
+                    "19501002",
+                    "19501003",
+                    "19501004",
+                    "19501005",
+                    "19501006"
+                  ]
                 },
                 "destination": {
                   "municipality_name": "Z\u00fcrich"
@@ -1937,15 +1937,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Maur"
-                },
-                "destination": {
-                  "municipality_name": "Z\u00fcrich"
-                }
-              },
-              {
-                "origin": {
-                  "municipality_name": "K\u00fcsnacht (ZH)"
+                  "grid_id": [
+                    "15401012",
+                    "19501001",
+                    "19501002",
+                    "19501003",
+                    "19501004",
+                    "19501005",
+                    "19501006"
+                  ]
                 },
                 "destination": {
                   "municipality_name": "Z\u00fcrich"
@@ -1976,15 +1976,15 @@
               },
               {
                 "origin": {
-                  "municipality_name": "Maur"
-                },
-                "destination": {
-                  "municipality_name": "Z\u00fcrich"
-                }
-              },
-              {
-                "origin": {
-                  "municipality_name": "K\u00fcsnacht (ZH)"
+                  "grid_id": [
+                    "15401012",
+                    "19501001",
+                    "19501002",
+                    "19501003",
+                    "19501004",
+                    "19501005",
+                    "19501006"
+                  ]
                 },
                 "destination": {
                   "municipality_name": "Z\u00fcrich"
@@ -2262,9 +2262,9 @@
     "code/additional/transport_display.py": "ab09ab70c65a0e1386b1d67bfac717cb219e3170870178443fa933e2edc8c3a4",
     "code/additional/trigger_optimization.py": "f4ad01e73d595bce9c9be6c9732362111f79c3f85f1009c2f0f9a41d814407a0",
     "code/additional/uncertainty.py": "10432673e33b9059824cb75f9286c19dcf93cb8cb896552081597c4e566d8141",
-    "code/parameters.py": "c763fb7ed19c37579154998cb60ff37714ebcfad5ea7539e73c24a910a51f7b8",
+    "code/parameters.py": "93028bc7420fadaf819e0cc2609d56b2b5595aaf73b03f13ac19f04e1306da10",
     "code/simulation_engine.py": "b1ce7813f61b1b46808aa1fd21a0be9760bf8b05ff454ca08638b23cf922a826",
-    "code/stages.py": "5513df67e6d3ca14ad2031574d456a8f997079102503d5bf79b404f472624637",
+    "code/stages.py": "b522e108d849ee50c23bb121852272dc5f2de95d4ef5d75e3dc8072daaf29813",
     "code/surrogate_model/__init__.py": "913ec659a888396e56db37d5d0971f4d767e6d3aafd10690442bb78f27b867ea",
     "code/surrogate_model/build_transport_surrogate.py": "cb9f3f4377735bfe98577ba1c02dcdf3090ca29851315af77e93a25779e0c875",
     "code/surrogate_model/od_gp.py": "ce03b9601c671d06974fc5acece46eed4867f9f139a5e130e8bd39cd0e7a04bf",
@@ -2286,16 +2286,16 @@
   },
   "reference_source_sha256": {
     "code/__init__.py": "421c01f1af482c603c7f45d91add8e927486e49ac37088d74d7237823d6ad9fa",
-    "code/adaptive_planning.py": "ed8dc28fba23082db30ad130ebb64960bdafb47e7fb9bab7a7c3a3867fcdce5d",
+    "code/adaptive_planning.py": "2178f1ae643f68dc3534db34c4145941a14041b099fc8ae7991e6b68bb92c88b",
     "code/additional/__init__.py": "9ddd4b71b697c94056a009a1676c42259102b25623ff5b5a4f57836b4779d23a",
     "code/additional/notebook_exports.py": "3a83839a9217a775f994c1d88c998ad4b4e217b76e8a1ee5639d5e0675d6b8a4",
     "code/additional/section_flows.py": "8b0c3fdf9c036f7a634636d8a06de4c67375be2f08349a588ce2a43d47e8932a",
     "code/additional/transport_display.py": "ab09ab70c65a0e1386b1d67bfac717cb219e3170870178443fa933e2edc8c3a4",
     "code/additional/trigger_optimization.py": "f4ad01e73d595bce9c9be6c9732362111f79c3f85f1009c2f0f9a41d814407a0",
     "code/additional/uncertainty.py": "10432673e33b9059824cb75f9286c19dcf93cb8cb896552081597c4e566d8141",
-    "code/parameters.py": "f48c9e0f29616e71bcef2290901093dc89f72ce289d51959058d830c6020f629",
+    "code/parameters.py": "93028bc7420fadaf819e0cc2609d56b2b5595aaf73b03f13ac19f04e1306da10",
     "code/simulation_engine.py": "b1ce7813f61b1b46808aa1fd21a0be9760bf8b05ff454ca08638b23cf922a826",
-    "code/stages.py": "5513df67e6d3ca14ad2031574d456a8f997079102503d5bf79b404f472624637",
+    "code/stages.py": "b522e108d849ee50c23bb121852272dc5f2de95d4ef5d75e3dc8072daaf29813",
     "code/surrogate_model/__init__.py": "913ec659a888396e56db37d5d0971f4d767e6d3aafd10690442bb78f27b867ea",
     "code/surrogate_model/build_transport_surrogate.py": "cb9f3f4377735bfe98577ba1c02dcdf3090ca29851315af77e93a25779e0c875",
     "code/surrogate_model/od_gp.py": "ce03b9601c671d06974fc5acece46eed4867f9f139a5e130e8bd39cd0e7a04bf",
